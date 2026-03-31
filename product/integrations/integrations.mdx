@@ -1,0 +1,227 @@
+---
+title: "Tích hợp kênh"
+description: "Kết nối chatbot EVOKA với website, Facebook Messenger và Zalo OA — tùy chỉnh widget và nhúng chỉ bằng một dòng code."
+keywords: ["tích hợp chatbot website", "nhúng chatbot", "kết nối Facebook Messenger", "Zalo OA chatbot", "EVOKA widget", "embed chatbot script", "tích hợp đa kênh"]
+icon: "plug"
+---
+
+EVOKA cho phép kết nối chatbot với nhiều kênh khác nhau, giúp bạn tiếp cận khách hàng ở bất cứ nơi nào họ tương tác — website, Facebook Messenger, hay Zalo OA.
+
+**Truy cập:** vào bot → chọn **Tích hợp** trên sidebar (nhóm Tích hợp và Phân tích).
+
+<Frame caption="Trang Tích hợp — kết nối Facebook, Zalo và tùy chỉnh widget nhúng website">
+  <img src="/images/integrations/integration-overview.png" alt="Trang Tích hợp EVOKA hiển thị 2 card Tích hợp Facebook và Tích hợp Zalo, bên dưới là mục Cài đặt tích hợp với Preview Desktop và tùy chỉnh giao diện" />
+</Frame>
+
+---
+
+## Kết nối Facebook Messenger
+
+Kết nối Fanpage Facebook để chatbot tự động trả lời tin nhắn Messenger 24/7.
+
+<Steps>
+  <Step title="Bấm Kết nối Facebook">
+    Tại mục **Tích hợp Facebook**, bấm nút **Kết nối Facebook** (màu xanh đậm).
+  </Step>
+
+  <Step title="Đăng nhập & cấp quyền">
+    Hệ thống chuyển đến trang Facebook — đăng nhập tài khoản có quyền quản trị Fanpage, sau đó cấp quyền truy cập tin nhắn cho **Evoka Chatbot Platform**.
+
+    <Frame caption="Popup Facebook yêu cầu xác nhận kết nối với Evoka Chatbot Platform">
+      <img src="/images/integrations/integration-facebook-oauth.png" alt="Popup Facebook OAuth hiển thị Reconnect to Evoka Chatbot Platform với nút Reconnect màu xanh và nút Not Now" />
+    </Frame>
+  </Step>
+
+  <Step title="Chọn Fanpage">
+    Chọn Fanpage bạn muốn kết nối từ danh sách. Cho phép tất cả quyền truy cập tin nhắn.
+  </Step>
+
+  <Step title="Hoàn tất">
+    Chatbot bắt đầu nhận và trả lời tin nhắn Messenger trên Fanpage đã chọn.
+  </Step>
+</Steps>
+
+<Note>
+  Bạn cần có quyền **Quản trị viên** hoặc **Biên tập viên** trên Fanpage để kết nối. Tài khoản cá nhân không đủ quyền sẽ không thấy Fanpage trong danh sách.
+</Note>
+
+---
+
+## Kết nối Zalo OA
+
+Liên kết Zalo Official Account để chatbot phục vụ khách hàng trên Zalo.
+
+<Steps>
+  <Step title="Bấm Kết nối Zalo">
+    Tại mục **Tích hợp Zalo**, bấm nút **Kết nối Zalo** (màu xanh đậm).
+  </Step>
+
+  <Step title="Đăng nhập Zalo">
+    Hệ thống chuyển đến trang xác thực Zalo OA — đăng nhập và xác nhận quyền.
+  </Step>
+
+  <Step title="Chọn OA">
+    Chọn Zalo Official Account bạn quản lý và xác nhận quyền truy cập.
+  </Step>
+
+  <Step title="Hoàn tất">
+    Chatbot bắt đầu nhận và trả lời tin nhắn trên Zalo OA.
+  </Step>
+</Steps>
+
+<Warning>
+  Zalo OA cần được **xác thực** (verified) trước khi kết nối. OA chưa xác thực có thể bị hạn chế tính năng.
+</Warning>
+
+---
+
+## Quản lý kênh đã kết nối
+
+Sau khi kết nối thành công, mỗi kênh Facebook/Zalo hiển thị dưới dạng card với thông tin:
+
+| Thông tin | Mô tả |
+|-----------|-------|
+| **Avatar + Tên** | Ảnh đại diện và tên Fanpage/OA |
+| **ID** | Page ID (Facebook) hoặc OA ID (Zalo) |
+| **Trạng thái** | Toggle **Bật/Tắt** — tạm ngừng nhận tin mà không xóa kênh |
+| **Xóa** | Nút xóa (biểu tượng thùng rác) — hiển thị hộp thoại xác nhận trước khi xóa vĩnh viễn |
+
+<Tip>**Tắt kênh** thay vì xóa khi bạn muốn tạm ngừng chatbot trên kênh đó — bật lại bất cứ lúc nào mà không cần kết nối lại.</Tip>
+
+---
+
+## Lưu ý trước khi tích hợp
+
+<Warning>
+  Bot cần ở trạng thái **Hoạt động** (kích hoạt) để widget và kênh social hoạt động. Nếu bot đang tắt, trang Tích hợp sẽ hiển thị **cảnh báo màu vàng** nhắc bạn kích hoạt bot trước.
+</Warning>
+
+---
+
+## Cài đặt tích hợp Website
+
+Mục **Cài đặt tích hợp** cho phép tùy chỉnh giao diện widget và nhúng bot vào website chỉ bằng một dòng code.
+
+### Tùy chỉnh giao diện
+
+<Frame caption="Cài đặt widget — chủ đề, kích thước, icon và khung preview trực tiếp">
+  <img src="/images/integrations/integration-widget-settings.png" alt="Cài đặt tích hợp EVOKA với Preview Desktop scale 38%, chủ đề giao diện Sáng, chiều rộng 600px, chiều cao 600px, và Widget Icon upload" />
+</Frame>
+
+| Tùy chọn | Mô tả |
+|-----------|-------|
+| **Preview** | Xem trước widget — chọn Desktop hoặc Mobile, điều chỉnh Scale (%) |
+| **Chủ đề giao diện** | Sáng hoặc Tối — phù hợp với theme website của bạn |
+| **Chiều rộng (px)** | Chiều rộng khung chat (mặc định: 600) |
+| **Chiều cao (px)** | Chiều cao khung chat (mặc định: 600) |
+| **Widget Icon** | Upload icon tùy chỉnh cho nút chat (góc phải dưới website) |
+
+<Tip>Dùng **Preview** để kiểm tra giao diện widget trước khi nhúng — đảm bảo kích thước và chủ đề phù hợp với website.</Tip>
+
+### Script tích hợp
+
+<Frame caption="Script nhúng, link chat trực tiếp và hướng dẫn cài đặt 3 bước">
+  <img src="/images/integrations/integration-embed-code.png" alt="Script tích hợp EVOKA với mã nhúng, link chat trực tiếp chat.evoka.vn, và hướng dẫn 3 bước: Sao chép script, Dán vào head, Hoàn tất" />
+</Frame>
+
+Sao chép đoạn **Script tích hợp** và dán vào website:
+
+```html
+<script
+  src="https://resources.evoka.vn/evoka-embed.js"
+  data-bot-id="mã-bot-của-bạn"
+  async
+  defer
+></script>
+```
+
+<Warning>
+  Mã `data-bot-id` được sinh tự động cho mỗi bot — **không cần thay đổi**, chỉ cần bấm **Sao chép** và dán nguyên đoạn mã.
+</Warning>
+
+### Hướng dẫn cài đặt
+
+<Steps>
+  <Step title="Sao chép script ở trên">
+    Bấm nút **Sao chép** bên cạnh đoạn mã tích hợp.
+  </Step>
+
+  <Step title="Dán vào thẻ &lt;head&gt; của website">
+    Thêm script vào trong thẻ `<head>` hoặc trước dòng `</body>` của trang HTML.
+  </Step>
+
+  <Step title="Hoàn tất!">
+    Bot sẽ tự động xuất hiện trên website của bạn.
+  </Step>
+</Steps>
+
+### Chat trực tiếp (không cần nhúng)
+
+Ngoài script nhúng, mỗi bot có **link chat trực tiếp** — khách hàng có thể trò chuyện mà không cần truy cập website:
+
+```
+https://chat.evoka.vn/{mã-bot-của-bạn}
+```
+
+Bấm **Mở liên kết chat** để mở trang chat hoặc chia sẻ link trực tiếp qua email, mạng xã hội.
+
+<Tip>Link chat trực tiếp hữu ích khi bạn muốn chia sẻ chatbot qua email, QR code hoặc mạng xã hội mà không cần website.</Tip>
+
+### Cần hỗ trợ?
+
+Nếu gặp vấn đề với tích hợp:
+
+- Kiểm tra **console trình duyệt** (F12 → Console) để xem lỗi
+- Đảm bảo file `evoka-embed.js` có thể truy cập từ domain của bạn
+- Bot cần được **kích hoạt** để hoạt động trên website
+
+---
+
+## Câu hỏi thường gặp
+
+<AccordionGroup>
+  <Accordion title="Có thể kết nối bot với nhiều kênh cùng lúc không?">
+    Có. Mỗi bot có thể kết nối đồng thời với website, Facebook và Zalo. Tất cả hội thoại đều hiển thị tại [Theo dõi hội thoại](/product/monitoring/live-chat).
+  </Accordion>
+
+  <Accordion title="Gỡ kết nối kênh có mất dữ liệu không?">
+    Không. Lịch sử hội thoại được giữ nguyên. Gỡ kết nối chỉ ngừng nhận tin nhắn mới từ kênh đó.
+  </Accordion>
+
+  <Accordion title="Bot có nội dung khác nhau trên mỗi kênh không?">
+    Không. Bot sử dụng cùng tri thức, kịch bản và cấu hình trên tất cả kênh. Nội dung nhất quán giúp đảm bảo trải nghiệm đồng bộ cho khách hàng.
+  </Accordion>
+
+  <Accordion title="Tôi có thể thay đổi kích thước widget sau khi nhúng không?">
+    Có. Chỉnh **Chiều rộng** và **Chiều cao** trong mục Cài đặt tích hợp — thay đổi tự động áp dụng mà không cần sửa mã nhúng trên website.
+  </Accordion>
+
+  <Accordion title="Link chat trực tiếp khác gì script nhúng?">
+    **Script nhúng** hiển thị widget chat ngay trên website của bạn. **Link chat trực tiếp** mở trang chat riêng trên `chat.evoka.vn` — phù hợp để chia sẻ qua email, QR code hoặc mạng xã hội.
+  </Accordion>
+
+  <Accordion title="Kết nối Facebook/Zalo bị lỗi thì sao?">
+    Kiểm tra quyền truy cập tài khoản (cần quyền quản trị). Nếu lỗi vẫn tiếp diễn, liên hệ [contact@evoka.vn](mailto:contact@evoka.vn).
+  </Accordion>
+
+  <Accordion title="Tắt kênh có ảnh hưởng gì?">
+    Khi **tắt** một kênh (toggle off), bot ngừng nhận tin nhắn mới từ kênh đó. Lịch sử hội thoại vẫn được giữ nguyên và bạn có thể **bật lại** bất cứ lúc nào.
+  </Accordion>
+
+  <Accordion title="Zalo hỗ trợ những loại tin nhắn nào?">
+    Bot xử lý tin nhắn **văn bản** và **hình ảnh**. Các loại tin khác (sticker, file, audio, video, vị trí) sẽ được trả lời tự động bằng thông báo "loại tin nhắn chưa hỗ trợ".
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Theo dõi hội thoại" icon="messages" href="/product/monitoring/live-chat">
+    Giám sát hội thoại trên mọi kênh đã kết nối.
+  </Card>
+  <Card title="Thống kê & Phân tích" icon="chart-line" href="/product/monitoring/analytics">
+    Xem số liệu hoạt động chatbot.
+  </Card>
+</CardGroup>

@@ -1,0 +1,239 @@
+---
+title: "Kịch bản hội thoại"
+description: "Tạo và quản lý kịch bản hội thoại cho chatbot EVOKA — thiết kế luồng bán hàng, tư vấn, thu thập thông tin khách hàng bằng trình thiết kế sơ đồ kéo thả."
+keywords: ["kịch bản chatbot", "script bán hàng AI", "luồng hội thoại", "EVOKA", "kịch bản tự động", "chatbot sales script", "flow editor", "thiết kế luồng bot"]
+icon: "code-branch"
+---
+
+**Kịch bản hội thoại** là tập hợp các bước được thiết kế theo luồng logic, giúp chatbot **chủ động dẫn dắt cuộc trò chuyện** — từ chào hỏi, tìm hiểu nhu cầu, gợi ý sản phẩm đến chốt đơn hàng.
+
+**Truy cập:** vào bot → chọn **Kịch bản** trên sidebar trái.
+
+<Frame caption="Trang quản lý kịch bản — danh sách kịch bản kèm trạng thái, sidebar hiển thị menu Kiến thức, Kịch bản, Bán hàng">
+  <img src="/images/script/script-list-page.png" alt="Trang quản lý kịch bản EVOKA hiển thị danh sách kịch bản Consultative_Sales_Script_Ultimate_v2 đang hoạt động, sidebar với menu Kiến thức, Kịch bản, Bán hàng" />
+</Frame>
+
+---
+
+## Khi nào cần kịch bản?
+
+<Note>
+  Nếu bot chỉ cần trả lời câu hỏi dựa trên tri thức (Q&A, tài liệu), bạn **không cần** tạo kịch bản. Kịch bản dành cho những luồng hội thoại cần **dẫn dắt có chủ đích**.
+</Note>
+
+| Mục tiêu | Ví dụ |
+|-----------|-------|
+| **Bán hàng** | Hỏi nhu cầu → gợi ý sản phẩm → chốt đơn |
+| **Tư vấn dịch vụ** | Giới thiệu → đánh giá phù hợp → đặt lịch |
+| **Thu thập thông tin** | Hỏi tên, SĐT, email → lưu vào hệ thống |
+| **Hỗ trợ khách hàng** | Phân loại vấn đề → hướng dẫn xử lý → xác nhận |
+
+---
+
+## Danh sách kịch bản
+
+Bảng danh sách hiển thị:
+
+| Cột | Mô tả |
+|-----|-------|
+| **STT** | Số thứ tự |
+| **Tên** | Tên kịch bản (VD: "Consultative_Sales_Script_Ultimate_v2") |
+| **Trạng thái** | Đang hoạt động / Không hoạt động |
+| **Thao tác** | Xóa kịch bản |
+
+<Tip>Mỗi bot có thể có nhiều kịch bản, nhưng chỉ những kịch bản ở trạng thái **Đang hoạt động** mới được sử dụng khi chat với khách.</Tip>
+
+---
+
+## Thêm kịch bản
+
+Bấm **+ Thêm kịch bản** (góc phải) để mở hộp thoại thêm mới:
+
+<Frame caption="Hộp thoại thêm kịch bản mới — chọn từ danh sách kịch bản mẫu có sẵn">
+  <img src="/images/script/script-add-modal.png" alt="Hộp thoại Thêm kịch bản mới trên EVOKA — dropdown chọn kịch bản mẫu Consultative_Sales_Script_Ultimate_v2 và nút Thêm" />
+</Frame>
+
+<Steps>
+  <Step title="Chọn kịch bản mẫu">
+    Chọn kịch bản từ dropdown **Chọn kịch bản** — hệ thống cung cấp các mẫu sẵn (bán hàng, chăm sóc KH...).
+  </Step>
+
+  <Step title="Xác nhận">
+    Bấm **Thêm** để thêm kịch bản vào bot. Kịch bản mới sẽ xuất hiện trong danh sách.
+  </Step>
+</Steps>
+
+<Note>
+  Bạn cũng có thể **tạo kịch bản mới** từ đầu. Bấm vào kịch bản vừa thêm để mở trình thiết kế luồng hội thoại.
+</Note>
+
+---
+
+## Trình thiết kế luồng
+
+Bấm vào một kịch bản để mở **trình thiết kế sơ đồ (React Flow)**. Giao diện chia 3 phần:
+
+<Frame caption="Trình thiết kế luồng kịch bản — panel block types (trái), sơ đồ luồng (giữa), chỉnh sửa bước (phải)">
+  <img src="/images/script/script-flow-editor.png" alt="Giao diện thiết kế kịch bản EVOKA dạng sơ đồ luồng với panel 10 loại block bên trái, sơ đồ Chào hỏi → Khám phá ở giữa, và panel chỉnh sửa bước bên phải" />
+</Frame>
+
+| Phần | Chức năng |
+|------|-----------|
+| **Loại Block** (trái) | 10 loại bước — bấm để thêm vào sơ đồ |
+| **Sơ đồ kịch bản** (giữa) | Kéo thả, nối các bước, zoom +/- |
+| **Chỉnh sửa bước** (phải) | Cấu hình chi tiết bước đang chọn |
+
+### 10 loại Block
+
+| Block | Mô tả | Khi nào dùng |
+|-------|-------|------------|
+| 💬 **Chào hỏi** | Lời chào, giới thiệu bot | Bước mở đầu |
+| 🔍 **Khám phá** | Khai thác nhu cầu, đặt câu hỏi | Tìm hiểu khách hàng |
+| 🔎 **Tìm kiếm** | Tìm sản phẩm/thông tin trong hệ thống | Tra cứu match nhu cầu |
+| 🖼️ **Trưng bày** | Hiển thị sản phẩm, card sản phẩm | Gợi ý/đề xuất |
+| 💳 **Thanh toán** | Tạo link thanh toán, xử lý đơn | Chốt đơn hàng |
+| 📋 **Thu thập thông tin** | Hỏi tên, SĐT, địa chỉ | Thu thập dữ liệu khách |
+| 📜 **Trả lời chính sách** | Trả lời về bảo hành, đổi trả | Xử lý câu hỏi chính sách |
+| ✅ **Xác nhận** | Tóm tắt, xác nhận thông tin | Trước khi kết thúc |
+| ⚠️ **Dự phòng** | Bot không hiểu, thiếu dữ liệu | Xử lý ngoại lệ |
+| ⚙️ **Tùy chỉnh** | Block tự do — bạn định nghĩa | Trường hợp đặc biệt |
+
+<Tip>Luôn đặt block **Dự phòng** trong kịch bản để xử lý khi bot không hiểu câu hỏi hoặc thiếu dữ liệu — tránh hội thoại bị "treo".</Tip>
+
+---
+
+## Chỉnh sửa bước
+
+Bấm vào bất kỳ block nào trên sơ đồ để mở panel **Chỉnh sửa bước** bên phải. Panel có 3 tab:
+
+### Tab Thông tin
+
+Cấu hình nội dung và vai trò của bước:
+
+<Frame caption="Tab Thông tin — đặt tên bước, mô tả, mục tiêu, màu sắc và công cụ">
+  <img src="/images/script/script-step-info.png" alt="Tab Thông tin trong panel chỉnh sửa bước EVOKA: tên bước Khám phá, mô tả, mục tiêu cho router, bảng màu 12 màu và mục công cụ" />
+</Frame>
+
+| Trường | Mô tả |
+|--------|-------|
+| **Tên bước** | Tên hiển thị trên sơ đồ (Bắt buộc) |
+| **Mô tả** | Mô tả chi tiết bước này làm gì (VD: "Tạo link thanh toán") |
+| **Mục tiêu cho router** | Hướng dẫn bot **khi nào chuyển đến bước này** (VD: "Gọi create_checkout_link. Không hỏi lại thông tin đã có.") |
+| **Màu sắc** | Chọn màu cho block trên sơ đồ — giúp phân biệt các nhóm bước |
+| **Công cụ** | Gán công cụ cho bước (VD: tìm kiếm sản phẩm, tạo đơn hàng) |
+
+<Warning>
+  **Mục tiêu cho router** rất quan trọng — đây là hướng dẫn để hệ thống AI quyết định khi nào nên chuyển sang bước này. Hãy viết rõ ràng, cụ thể.
+</Warning>
+
+---
+
+### Tab Điều kiện
+
+Thiết lập **điều kiện chuyển hướng** — quy định khi nào bot chuyển sang bước tiếp theo:
+
+<Frame caption="Tab Điều kiện — thiết lập điều kiện chuyển hướng với độ ưu tiên và bước đích">
+  <img src="/images/script/script-step-condition.png" alt="Tab Điều kiện trong panel chỉnh sửa bước EVOKA: điều kiện chuyển hướng với độ ưu tiên Trung bình, bước chuyển hướng, mô tả và màu đường nối" />
+</Frame>
+
+Mỗi điều kiện gồm:
+
+| Trường | Mô tả |
+|--------|-------|
+| **Độ ưu tiên** | Trung bình / Cao / Thấp — quyết định thứ tự xét |
+| **Bước chuyển hướng** | ID bước đích hoặc "kết thúc" |
+| **Mô tả** | Mô tả khi nào điều kiện này kích hoạt (VD: "Đã tạo link thành công") |
+| **Màu đường nối** | Màu đường nối trên sơ đồ |
+
+Bấm **+ Thêm điều kiện** để tạo nhiều nhánh rẽ:
+
+<Frame caption="Nhiều điều kiện chuyển hướng — bot sẽ xét theo thứ tự ưu tiên">
+  <img src="/images/script/script-step-condition-multi.png" alt="Tab Điều kiện với 2 điều kiện chuyển hướng: Điều kiện 1 Mặc định và Điều kiện 2, mỗi điều kiện có độ ưu tiên và bước chuyển hướng riêng" />
+</Frame>
+
+<Note>
+  Bot xét điều kiện **theo thứ tự ưu tiên** (Cao → Trung bình → Thấp). Điều kiện đầu tiên khớp sẽ được chọn. Nên đặt điều kiện **Mặc định** (default) cuối cùng để tránh hội thoại bị treo.
+</Note>
+
+---
+
+### Tab Nâng cao
+
+Cấu hình nâng cao giúp bot xử lý chính xác:
+
+<Frame caption="Tab Nâng cao — thêm ví dụ câu hỏi và hành động bị cấm">
+  <img src="/images/script/script-step-advanced.png" alt="Tab Nâng cao trong panel chỉnh sửa bước EVOKA: ví dụ câu hỏi 'Link thanh toán của bạn đây ạ: {checkout_url}' và hành động bị cấm 'Không tạo link khi chưa có thông tin sản phẩm'" />
+</Frame>
+
+| Mục | Mô tả | Ví dụ |
+|-----|-------|-------|
+| **Ví dụ câu hỏi** | Mẫu câu bot nên trả lời ở bước này | "Link thanh toán của bạn đây ạ: {checkout_url}" |
+| **Hành động bị cấm** | Những điều bot **không được làm** ở bước này | "Không tạo link khi chưa có thông tin sản phẩm" |
+
+<Tip>**Ví dụ câu hỏi** hỗ trợ biến dữ liệu — VD: `{checkout_url}`, `{product_name}`. Bot sẽ tự thay thế bằng giá trị thực khi chat.</Tip>
+
+---
+
+## Lưu kịch bản
+
+Sau khi thiết kế xong luồng, bấm **Lưu kịch bản** (góc phải trên) để mở hộp thoại lưu:
+
+<Frame caption="Hộp thoại lưu kịch bản — nhập tên, mô tả và mục tiêu tổng thể">
+  <img src="/images/script/script-save-modal.png" alt="Hộp thoại Lưu kịch bản EVOKA: nhập tên kịch bản, mô tả playbook bán hàng và mục tiêu tối đa hóa tỷ lệ chuyển đổi" />
+</Frame>
+
+| Trường | Mô tả |
+|--------|-------|
+| **Tên kịch bản** | Tên nhận diện (VD: "Consultative_Sales_Script_Ultimate_v2") |
+| **Mô tả kịch bản** | Mô tả ngắn về mục đích (VD: "Playbook bán hàng tối thượng. Ưu tiên tốc độ: Khách hỏi là có hàng ngay.") |
+| **Mục tiêu của kịch bản** | Mục tiêu tổng thể (VD: "Tối đa hóa tỷ lệ chuyển đổi bằng cách hiển thị sản phẩm sớm nhất có thể") |
+
+---
+
+## Mẹo thiết kế
+
+- **Giữ ngắn gọn** — không quá 7-10 bước, tránh rối luồng
+- **Luôn có Dự phòng** — tránh hội thoại bị "treo "
+- **Viết rõ mục tiêu router** — giúp AI quyết định chuyển bước chính xác
+- **Thêm ví dụ câu hỏi** — cải thiện chất lượng phản hồi
+- **Đặt hành động bị cấm** — ngăn bot làm sai ở bước quan trọng
+- **Test bằng Chat thử** — luôn thử trước khi kích hoạt
+
+---
+
+## Câu hỏi thường gặp
+
+<AccordionGroup>
+  <Accordion title="Kịch bản và tri thức bot khác nhau thế nào?">
+    **Tri thức** giúp bot trả lời câu hỏi (ai hỏi gì → bot tìm câu trả lời). **Kịch bản** giúp bot chủ động dẫn dắt cuộc trò chuyện. Hai tính năng bổ sung cho nhau — kịch bản dẫn dắt luồng, tri thức cung cấp nội dung chi tiết.
+  </Accordion>
+
+  <Accordion title="Bot ưu tiên kịch bản hay tri thức khi trả lời?">
+    Nếu cuộc trò chuyện đang trong luồng kịch bản, bot ưu tiên theo kịch bản. Nếu khách hỏi ngoài luồng, bot sẽ dùng tri thức để trả lời rồi quay lại kịch bản.
+  </Accordion>
+
+  <Accordion title="Block Dự phòng dùng khi nào?">
+    Khi bot không hiểu câu hỏi, gặp lỗi, hoặc thiếu dữ liệu để tiếp tục. Block **Dự phòng** giúp bot xử lý nhẹ nhàng thay vì "treo" cuộc trò chuyện — ví dụ: "Xin lỗi, mình chưa rõ ý bạn. Bạn có thể nói rõ hơn không?"
+  </Accordion>
+
+  <Accordion title="'Mục tiêu cho router' là gì?">
+    Đây là hướng dẫn bằng ngôn ngữ tự nhiên cho hệ thống AI — giúp nó quyết định **khi nào** nên chuyển đến bước này. Viết càng cụ thể, bot chuyển bước càng chính xác. Ví dụ: "Gọi create_checkout_link. Không hỏi lại thông tin đã có."
+  </Accordion>
+
+  <Accordion title="Có thể dùng nhiều kịch bản cùng lúc không?">
+    Có. Bạn có thể tạo nhiều kịch bản ở trạng thái hoạt động. Bot sẽ chọn kịch bản phù hợp dựa trên ngữ cảnh cuộc trò chuyện.
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Theo dõi hội thoại" icon="messages" href="/product/monitoring/live-chat">
+    Giám sát và phản hồi trực tiếp cuộc trò chuyện với khách hàng.
+  </Card>
+  <Card title="Tích hợp kênh" icon="plug" href="/product/integrations/integrations">
+    Kết nối chatbot với website, Facebook, Zalo.
+  </Card>
+</CardGroup>

@@ -1,0 +1,148 @@
+---
+title: "Thiết lập Shop bán hàng"
+description: "Hướng dẫn thiết lập và kích hoạt trang bán hàng trong EVOKA: hoàn thành 6 điều kiện, quản lý thương hiệu, danh mục và bật shop cho chatbot AI."
+keywords: ["shop chatbot", "bán hàng AI", "kích hoạt shop EVOKA", "thương hiệu", "danh mục sản phẩm", "trang bán hàng"]
+icon: "store"
+---
+
+Hệ thống bán hàng trong EVOKA cho phép bạn biến chatbot AI thành **nhân viên tư vấn và bán hàng tự động**. Bot sẽ giới thiệu sản phẩm, tư vấn khách hàng và hỗ trợ đặt hàng — tất cả thông qua hội thoại.
+
+Để bắt đầu, bạn cần **kích hoạt trang bán hàng (Shop)** bằng cách hoàn thành 6 điều kiện bên dưới.
+
+**Truy cập:** vào trang quản lý bot → chọn bot → tab **Shop** trên sidebar.
+
+---
+
+## 6 điều kiện kích hoạt Shop
+
+Giao diện hiển thị thanh **tiến trình** (progress bar) và danh sách các điều kiện dạng checklist. Mỗi điều kiện hoàn thành sẽ được đánh dấu ✅.
+
+<Frame caption="Trang Cấu hình bán hàng với 6 điều kiện kích hoạt và thanh tiến trình">
+  <img src="/images/bot-shop-overview/shop-checklist-complete.png" alt="Trang cấu hình bán hàng EVOKA với 6/6 điều kiện hoàn thành và thanh tiến trình 100%" />
+</Frame>
+
+<Steps>
+  <Step title="Đặt tên Shop">
+    Nhập tên cửa hàng trực tiếp trên giao diện. Đây là tên hiển thị cho khách hàng khi truy cập trang bán hàng.
+
+    - Nhập vào ô **Tên shop** → bấm **Lưu**
+  </Step>
+
+  <Step title="Thông tin doanh nghiệp">
+    Cập nhật thông tin giới thiệu doanh nghiệp tại trang **Cài đặt tài khoản**.
+
+    - Bấm vào link → chuyển tới `/setting/profile`
+    - Điền đầy đủ thông tin công ty
+  </Step>
+
+  <Step title="Thêm sản phẩm">
+    Tạo ít nhất 1 sản phẩm trong danh mục. Xem hướng dẫn chi tiết tại [Quản lý sản phẩm](/product/commerce/products).
+
+    - Bấm vào link → chuyển tới tab **Sản phẩm**
+  </Step>
+
+  <Step title="Cấu hình Script">
+    Thiết lập kịch bản tự động (Script) cho chatbot. Script quy định cách bot tương tác với khách hàng trong quy trình bán hàng.
+
+    - Bấm vào link → chuyển tới tab **Script**
+  </Step>
+
+  <Step title="Chính sách bán hàng & bảo hành">
+    Nạp tri thức về chính sách bán hàng, đổi trả, bảo hành, vận chuyển vào [Kiến thức bot](/product/knowledge-base/upload-files). Bot sẽ dùng thông tin này khi khách hỏi về chính sách.
+
+    - Bấm vào link → chuyển tới tab **Kiến thức** → upload file chính sách
+  </Step>
+
+  <Step title="Điều khoản sử dụng & Bảo mật">
+    Xác nhận bạn đã đọc và đồng ý với Điều khoản sử dụng và Chính sách bảo mật của EVOKA.
+
+    - Bấm vào link → mở trang điều khoản
+  </Step>
+</Steps>
+
+---
+
+## Kích hoạt Shop
+
+Khi **tất cả 6 điều kiện** hoàn thành (progress bar 100%), nút **Kích hoạt** sẽ sáng lên:
+
+- Bật **nút "Công khai cửa hàng"** → Shop chính thức hoạt động
+- Trang bán hàng hiển thị tất cả sản phẩm và thông tin doanh nghiệp cho khách hàng
+- Chatbot bắt đầu tư vấn và hỗ trợ đặt hàng tự động
+
+<Frame caption="Nút kích hoạt Shop: 'Cửa hàng đang hoạt động' khi 6/6 điều kiện hoàn thành">
+  <img src="/images/bot-shop-overview/shop-activation-toggle.png" alt="Nút kích hoạt trang bán hàng EVOKA đang bật, hiển thị 'Cửa hàng đang hoạt động'" />
+</Frame>
+
+<Warning>
+  Nếu chưa hoàn thành tất cả 6 điều kiện, nút kích hoạt sẽ **bị khóa** và hiển thị cảnh báo: "Vui lòng hoàn thành tất cả điều kiện để kích hoạt".
+</Warning>
+
+---
+
+## Quản lý thương hiệu
+
+Thương hiệu (Brand) giúp phân loại sản phẩm theo nhà sản xuất hoặc thương hiệu phân phối.
+
+**Truy cập:** tab **Thương hiệu** trên sidebar.
+
+| Thao tác | Mô tả |
+|----------|-------|
+| **Tạo mới** | Bấm **+ Tạo** → nhập tên thương hiệu trong dialog |
+| **Tìm kiếm** | Nhập tên vào ô tìm kiếm (có debounce 300ms) |
+| **Chỉnh sửa** | Bấm icon ✏️ trên hàng → mở dialog chỉnh sửa |
+| **Xóa** | Bấm icon 🗑️ → xác nhận xóa |
+
+<Frame caption="Giao diện quản lý thương hiệu với ô tìm kiếm, nút Thêm mới và danh sách brands">
+  <img src="/images/bot-shop-overview/brands-manage.png" alt="Trang quản lý thương hiệu EVOKA với ô tìm kiếm, danh sách brands và nút Thêm mới" />
+</Frame>
+
+<Tip>
+  Khi tạo sản phẩm, bạn có thể **tạo thương hiệu mới ngay** bằng cách nhập tên vào ô thương hiệu rồi nhấn Enter — không cần vào trang quản lý riêng.
+</Tip>
+
+---
+
+## Danh mục sản phẩm
+
+Danh mục (Category) được quản lý bởi hệ thống EVOKA và **gán cho từng Shop** khi tạo. Bạn có thể xem danh mục tại tab **Danh mục** nhưng không thể tự thêm mới.
+
+**Truy cập:** tab **Danh mục** trên sidebar.
+
+- Giao diện hiển thị bảng dữ liệu với ô tìm kiếm
+- Danh mục quyết định **thuộc tính phân loại** (attributes) khả dụng khi tạo sản phẩm
+
+<Frame caption="Trang Quản lý danh mục: bảng dữ liệu với cột Danh mục và Master Tool">
+  <img src="/images/bot-shop-overview/category-management.png" alt="Trang quản lý danh mục EVOKA với bảng dữ liệu, ô tìm kiếm và cột Master Tool" />
+</Frame>
+
+---
+
+## Câu hỏi thường gặp
+
+<AccordionGroup>
+  <Accordion title="Có thể tắt Shop sau khi kích hoạt không?">
+    Có. Bật/tắt nút "Công khai cửa hàng" bất cứ lúc nào. Khi tắt, trang bán hàng sẽ ẩn và chatbot không còn đề xuất sản phẩm.
+  </Accordion>
+
+  <Accordion title="Tại sao không thể thêm danh mục mới?">
+    Danh mục được quản lý tập trung bởi EVOKA để đảm bảo tính nhất quán. Mỗi Shop được gán danh mục phù hợp khi thiết lập.
+  </Accordion>
+
+  <Accordion title="Cần bao nhiêu sản phẩm tối thiểu để kích hoạt?">
+    Chỉ cần **1 sản phẩm** được tạo thành công là đủ điều kiện.
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Quản lý sản phẩm" icon="box" href="/product/commerce/products">
+    Tạo, chỉnh sửa sản phẩm và quản lý biến thể.
+  </Card>
+  <Card title="Quản lý đơn hàng" icon="receipt" href="/product/commerce/orders">
+    Xem và xử lý đơn hàng từ chatbot AI.
+  </Card>
+</CardGroup>

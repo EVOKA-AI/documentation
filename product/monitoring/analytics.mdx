@@ -1,0 +1,103 @@
+---
+title: "Thống kê & Phân tích"
+description: "Theo dõi số tin nhắn, lượng khách hàng tiếp cận và xu hướng tương tác chatbot EVOKA theo thời gian."
+keywords: ["thống kê chatbot", "phân tích hội thoại", "hiệu suất bot AI", "EVOKA", "báo cáo chatbot", "analytics bot", "biểu đồ tương tác"]
+icon: "chart-line"
+---
+
+Tab **Phân tích** cung cấp số liệu thống kê hoạt động hội thoại của bot — giúp bạn đánh giá hiệu suất và theo dõi xu hướng tương tác khách hàng.
+
+**Truy cập:** vào bot → chọn **Phân tích** trên sidebar (nhóm Tích hợp và Phân tích).
+
+<Frame caption="Trang Phân tích — hiển thị 2 chỉ số chính và bộ lọc khoảng thời gian">
+  <img src="/images/monitoring/analytics-overview.png" alt="Trang Phân tích EVOKA hiển thị 2 card: Số tin nhắn đã trả lời (0) và Khách hàng đã tiếp cận (0), với bộ lọc thời gian 24 thg 9 2025 - 30 thg 9 2025" />
+</Frame>
+
+---
+
+## Chỉ số chính
+
+Trang Phân tích hiển thị 2 chỉ số chính dưới dạng card:
+
+| Chỉ số | Ý nghĩa |
+|--------|---------|
+| **Số tin nhắn đã trả lời** | Tổng số tin nhắn mà bot đã trả lời trong khoảng thời gian chọn |
+| **Khách hàng đã tiếp cận** | Tổng số khách hàng đã tương tác với bot trong khoảng thời gian chọn |
+
+<Note>Hai chỉ số này phản ánh mức độ hoạt động thực tế của bot — nếu cả hai đều thấp, hãy kiểm tra lại kênh tích hợp hoặc cấu hình kịch bản.</Note>
+
+---
+
+## Chọn khoảng thời gian
+
+Bấm vào **bộ lọc thời gian** (góc phải trên) để mở calendar. Hỗ trợ chọn nhanh hoặc chọn tùy chỉnh:
+
+<Frame caption="Bộ lọc thời gian — calendar 2 tháng kèm các preset nhanh">
+  <img src="/images/monitoring/analytics-date-picker.png" alt="Bộ lọc thời gian EVOKA với calendar 2 tháng, bên phải có các preset: Hôm nay, Hôm qua, 7 ngày qua, 14 ngày qua, 30 ngày qua, Tuần này, Tuần trước, Tháng này, Tháng trước" />
+</Frame>
+
+| Preset | Khoảng thời gian |
+|--------|-----------------|
+| **Hôm nay** | Chỉ ngày hiện tại |
+| **Hôm qua** | Ngày hôm trước |
+| **7 ngày qua** | 1 tuần gần nhất |
+| **14 ngày qua** | 2 tuần gần nhất |
+| **30 ngày qua** | 1 tháng gần nhất |
+| **Tuần này / trước** | Tuần hiện tại hoặc tuần trước |
+| **Tháng này / trước** | Tháng hiện tại hoặc tháng trước |
+
+<Tip>Chọn khoảng thời gian dài hơn (30 ngày, tháng) để nhìn rõ xu hướng. Chọn ngắn (hôm nay, 7 ngày) để kiểm tra hoạt động gần đây.</Tip>
+
+---
+
+## Biểu đồ xu hướng
+
+Phía dưới 2 card chỉ số, biểu đồ đường hiển thị xu hướng theo thời gian với 2 đường:
+
+<Frame caption="Biểu đồ xu hướng — đường Tin nhắn (đỏ) và Khách hàng (xanh) theo ngày">
+  <img src="/images/monitoring/analytics-chart.png" alt="Biểu đồ đường EVOKA hiển thị xu hướng Tin nhắn (đường đỏ cam, peak ~45) và Khách hàng (đường xanh, ~26) từ 28-01-2026 đến 06-03-2026" />
+</Frame>
+
+| Đường | Màu | Ý nghĩa |
+|-------|-----|---------|
+| **Tin nhắn** | 🔴 Đỏ cam | Số tin nhắn bot trả lời mỗi ngày |
+| **Khách hàng** | 🟢 Xanh | Số khách hàng tương tác mỗi ngày |
+
+Biểu đồ giúp bạn nhận diện:
+
+- **Đỉnh tương tác** — thời điểm khách chat nhiều nhất
+- **Xu hướng tăng/giảm** — hiệu quả sau khi thay đổi kịch bản hoặc bổ sung tri thức
+- **Mối quan hệ** — so sánh số tin nhắn với số khách (tin nhắn/khách trung bình)
+
+---
+
+## Cách sử dụng số liệu
+
+<AccordionGroup>
+  <Accordion title="Đánh giá chất lượng phản hồi">
+    Nếu **số tin nhắn** cao nhưng **khách hàng** thấp, một vài khách chat rất nhiều — có thể bot đang gặp khó khăn khi trả lời. Bổ sung [tri thức](/product/knowledge-base/upload-files) hoặc cải thiện [kịch bản](/product/monitoring/scripts).
+  </Accordion>
+
+  <Accordion title="Phát hiện thời điểm vàng">
+    Từ biểu đồ xu hướng, bạn biết thời điểm nào khách tương tác nhiều nhất — hữu ích cho việc lên lịch chạy quảng cáo hoặc bố trí nhân viên hỗ trợ.
+  </Accordion>
+
+  <Accordion title="Đo hiệu quả thay đổi">
+    Sau khi cập nhật kịch bản hoặc tri thức, so sánh các chỉ số **trước và sau** để đánh giá tác động. Chọn 2 khoảng thời gian tương đương (VD: tuần trước vs tuần này).
+  </Accordion>
+</AccordionGroup>
+
+<Tip>Kiểm tra tab Phân tích **hàng tuần** để nắm bắt xu hướng và điều chỉnh chiến lược nội dung kịp thời.</Tip>
+
+---
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Theo dõi hội thoại" icon="messages" href="/product/monitoring/live-chat">
+    Giám sát và phản hồi trực tiếp cuộc trò chuyện.
+  </Card>
+  <Card title="Kịch bản hội thoại" icon="shuffle" href="/product/monitoring/scripts">
+    Thiết kế luồng hội thoại cho bot.
+  </Card>
+</CardGroup>

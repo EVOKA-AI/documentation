@@ -1,0 +1,111 @@
+---
+title: "Cài đặt chatbot"
+description: "Chỉnh sửa thông tin, tính cách, giọng điệu và hành vi tương tác của chatbot EVOKA sau khi tạo."
+keywords: ["cài đặt chatbot", "cấu hình bot", "tính cách bot AI", "giọng điệu chatbot", "EVOKA"]
+icon: "gear"
+---
+
+Sau khi tạo bot, bấm vào tên bot trong danh sách để mở trang cài đặt chi tiết. Sidebar bên trái hiển thị 5 nhóm chức năng với tổng cộng 11 section.
+
+## Tổng quan sidebar
+
+| Nhóm | Section | Chức năng |
+|------|---------|-----------|
+| **Cấu hình** | Thông tin chung | Tên, ngôn ngữ, avatar, mô tả, trạng thái |
+| | Cấu hình bot | Tính cách (4 tabs) + Hội thoại |
+| | Trang bán hàng | Giao diện shop của bot |
+| **Kiến thức** | Kiến thức | Quản lý tài liệu huấn luyện |
+| | Kịch bản | Kịch bản chốt đơn |
+| **Bán hàng** | Thương hiệu | Quản lý thương hiệu |
+| | Danh mục | Phân loại sản phẩm |
+| | Sản phẩm | Quản lý danh mục sản phẩm |
+| **Tích hợp & Phân tích** | Tích hợp | Kết nối website, mạng xã hội |
+| | Phân tích | Thống kê hội thoại |
+| **Công cụ & Thử nghiệm** | Chat thử | Thử nghiệm trực tiếp phản hồi của bot |
+
+<Note>Khi bạn chỉnh sửa bất kỳ trường nào, hệ thống hiển thị thanh cảnh báo **"Bạn có thay đổi chưa lưu"** kèm nút **Lưu**. Nếu bạn chuyển trang mà chưa lưu, hệ thống sẽ hỏi xác nhận trước khi rời đi.</Note>
+
+---
+
+## Thông tin chung
+
+Section này chứa các trường nhận dạng cơ bản của bot:
+
+| Trường | Mô tả |
+|--------|-------|
+| **Tên Bot** | Tên hiển thị khi chat. 3-30 ký tự |
+| **Ngôn ngữ** | Ngôn ngữ chính bot sử dụng để phản hồi (10 ngôn ngữ) |
+| **Avatar** | Ảnh đại diện (JPG/PNG) |
+| **Mô tả** | Thông tin về chức năng và mục đích bot |
+| **Trạng thái** | Switch bật/tắt — khi tắt, bot ngừng nhận tin nhắn mới |
+
+<Frame caption="Trang Thông tin chung hiển thị tên, ngôn ngữ, avatar và trạng thái hoạt động">
+  <img src="/images/overview/bot-general-info.png" alt="Trang Thông tin chung bot EVOKA hiển thị tên, ngôn ngữ, avatar, mô tả và switch trạng thái hoạt động" />
+</Frame>
+
+<Tip>Khi tắt trạng thái, khách hàng sẽ nhận thông báo bot đang bảo trì. Bạn có thể bật lại bất kỳ lúc nào.</Tip>
+
+---
+
+## Cấu hình bot
+
+Section này gồm 2 card riêng biệt: **Tính cách** và **Hội thoại**.
+
+### Tính cách
+
+Hiển thị 4 tab cấu hình bên trái, kèm bảng **Preview** tổng hợp cấu hình hiện tại bên phải:
+
+| Tab | Chức năng | Số tùy chọn |
+|-----|-----------|:-----------:|
+| Vai trò (Identity) | Danh tính cốt lõi: trợ lý công ty, chuyên gia, hỗ trợ KH, trợ lý cá nhân | 5 |
+| Định vị (Audience) | Quan hệ với khách: ngang hàng, chuyên nghiệp | 3 |
+| Xưng hô (Pronouns) | Cách xưng hô: tôi/mình, em/chúng em, trung tính | 4 |
+| Giọng điệu (Tone) | Phong cách nói: thân thiện, ấm áp, trang trọng | 4 |
+
+<Warning>Thay đổi **Vai trò** ảnh hưởng trực tiếp cách bot phản hồi — bot sẽ tự nhận thức bản thân theo vai trò mới. Kiểm tra lại phản hồi trong **Chat thử** sau khi thay đổi.</Warning>
+
+### Hội thoại
+
+Card riêng biệt bên dưới, chứa:
+
+| Trường | Mô tả |
+|--------|-------|
+| **Loại bot** | Phân loại theo chức năng (hiện tại: General) |
+| **Tin nhắn chào mừng** | Câu mở đầu khi khách bắt đầu chat |
+| **Tin nhắn nhanh** | Danh sách câu gợi ý, bấm **+ Thêm** để thêm |
+
+<Frame caption="Trang Cấu hình bot với card Tính cách (tabs + preview) và card Hội thoại">
+  <img src="/images/overview/bot-config.png" alt="Trang Cấu hình bot EVOKA hiển thị 4 tab Tính cách kèm preview và card Hội thoại với tin nhắn chào và tin nhắn nhanh" />
+</Frame>
+
+Tham khảo chi tiết các tùy chọn tại [Tạo chatbot mới → Phong cách giao tiếp](/product/bot-management/create-bot#cấu-hình-phong-cách-giao-tiếp).
+
+---
+
+## Chat thử (Playground)
+
+Section **Chat thử** (thuộc nhóm *Công cụ & Thử nghiệm* trong sidebar) cho phép bạn kiểm tra ngay phản hồi của bot trước khi đưa vào hoạt động thực tế — không cần kết nối kênh.
+
+<Frame caption="Giao diện Chat thử — thử nghiệm bot trực tiếp trong EVOKA">
+  <img src="/images/troubleshooting/playground.png" alt="Giao diện Playground trong EVOKA để thử nghiệm phản hồi bot" />
+</Frame>
+
+**Tính năng chính:**
+- Nhập câu hỏi bất kỳ để xem bot trả lời như thế nào dựa trên **Kiến thức** hiện tại.
+- Nút **Làm mới** — xoá lịch sử hội thoại, bắt đầu cuộc trò chuyện mới.
+- Nút **Gửi yêu cầu hỗ trợ** — tạo ticket hỗ trợ trực tiếp từ màn hình này.
+
+<Tip>Sau mỗi lần thay đổi **Tính cách** hoặc **System Prompt**, hãy vào Chat thử để kiểm tra bot có phản hồi đúng ý không trước khi lưu.</Tip>
+
+---
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Nạp tri thức" icon="book-open" href="/product/knowledge-base/upload-files">
+    Tải tài liệu hoặc tạo Q&A để bot học và trả lời chính xác.
+  </Card>
+  <Card title="Crawl website" icon="globe" href="/product/knowledge-base/website-crawl">
+    Tự động nạp nội dung từ URL website, YouTube, Facebook.
+  </Card>
+</CardGroup>

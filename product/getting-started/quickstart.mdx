@@ -1,0 +1,110 @@
+---
+title: "Bắt đầu sử dụng"
+description: "Tạo chatbot EVOKA đầu tiên trong 3 bước: khai báo danh tính, nạp tri thức, chat thử."
+keywords: ["tạo chatbot", "hướng dẫn", "quickstart", "EVOKA", "onboarding"]
+icon: "rocket"
+---
+
+Khi bạn đăng nhập EVOKA lần đầu, hệ thống hiển thị trang Onboarding với tiêu đề **"Chào mừng đến với EVOKA platform!"** kèm danh sách 6 nhiệm vụ hướng dẫn và video YouTube tương ứng. Bạn có thể theo dõi tiến độ hoàn thành ở phần **Thư viện video hướng dẫn** (0/8 video đã xem).
+
+<Frame caption="Trang Onboarding hiển thị 6 nhiệm vụ bắt đầu và video hướng dẫn YouTube">
+  <img src="/images/onboarding/evoka-onboarding-page.png" alt="Trang onboarding EVOKA hiển thị 6 nhiệm vụ thiết lập chatbot đầu tiên kèm video hướng dẫn" />
+</Frame>
+
+Trang này hướng dẫn bạn qua 6 bước:
+
+| # | Nhiệm vụ | Mô tả |
+|---|---|---|
+| 1 | Xem video Tổng quan hệ thống | Demo các tính năng chính |
+| 2 | Tạo chatbot đầu tiên | Tạo chatbot để bắt đầu tương tác với khách hàng |
+| 3 | Thêm tài liệu đầu tiên | Tải lên tài liệu để huấn luyện chatbot |
+| 4 | Thiết lập kịch bản | Chọn kịch bản chốt đơn phù hợp cho chatbot |
+| 5 | Tích hợp | Tích hợp chatbot vào website hoặc ứng dụng |
+| 6 | Khám phá gói và giá | Tìm hiểu các gói dịch vụ |
+
+Dưới đây là 3 bước cốt lõi để chatbot của bạn sẵn sàng hoạt động.
+
+---
+
+<Steps>
+  <Step title="Khai báo danh tính bot">
+    Từ Sidebar, chọn **Bot** > bấm **Tạo Bot Mới**. Dialog hiện ra với 3 tab cấu hình:
+
+    ### Tab 1: Thông tin cơ bản
+
+    - **Tên Bot** và **Avatar**: tên gọi và hình ảnh đại diện hiển thị khi chat.
+    - **Loại bot**: chọn phiên bản AI (ví dụ: EVOKA AI 1.0).
+    - **Ngành hàng**: chọn danh mục phù hợp với lĩnh vực kinh doanh.
+    - **Mô tả**: ghi chú về chức năng của bot.
+
+    <Frame caption="Tab Thông tin cơ bản — điền tên, chọn loại bot, avatar và ngành hàng">
+      <img src="/images/onboarding/evoka-create-bot-basic.png" alt="Dialog tạo bot mới trên EVOKA tab Thông tin cơ bản với các trường Tên Bot, Loại bot, Avatar, Ngành hàng và Mô tả" />
+    </Frame>
+
+    ### Tab 2: Phong cách giao tiếp
+
+    - **Danh tính / Vai trò**: nhân viên tư vấn, chuyên gia bất động sản, hay beauty blogger.
+    - **Cách định vị với người dùng**: khách mua lẻ, doanh nghiệp, hay học sinh.
+    - **Cách xưng hô**: mình/bạn, dì/cháu — tùy đối tượng khách hàng.
+    - **Ngôn ngữ**: Tiếng Việt hoặc ngôn ngữ khác.
+    - **Giọng điệu giao tiếp**: nghiêm túc, thân thiện, hay hóm hỉnh.
+
+    <Frame caption="Tab Phong cách giao tiếp — cấu hình danh tính, xưng hô và giọng điệu">
+      <img src="/images/onboarding/evoka-create-bot-style.png" alt="Tab Phong cách giao tiếp cho phép cấu hình danh tính, cách xưng hô, ngôn ngữ và giọng điệu của bot" />
+    </Frame>
+
+    ### Tab 3: Hành vi & Tương tác
+
+    - **Tin nhắn chào mừng**: câu mở đầu khi khách bắt đầu chat (ví dụ: "Chào bạn! Mình có thể giúp gì cho bạn hôm nay?").
+    - **Tin nhắn nhanh cho người dùng**: tạo các câu mở đầu gợi ý để khách dễ bắt chuyện.
+
+    <Frame caption="Tab Hành vi & Tương tác — thiết lập tin nhắn chào mừng và câu gợi ý nhanh">
+      <img src="/images/onboarding/evoka-create-bot-behavior.png" alt="Tab Hành vi và Tương tác cho phép cấu hình tin nhắn chào mừng và tin nhắn nhanh gợi ý cho người dùng" />
+    </Frame>
+
+    Đảm bảo **Trạng thái hoạt động** đang bật, sau đó bấm **Tạo Bot**.
+
+    <Tip>Video hướng dẫn: [Tạo chatbot đầu tiên](https://www.youtube.com/watch?v=v4tbb007d44)</Tip>
+  </Step>
+
+  <Step title="Nạp tri thức cơ bản">
+    Chuyển qua tab **Kiến thức** trong giao diện quản lý Bot. Bạn có 3 cách nạp dữ liệu:
+
+    - **Kiến thức thủ công**: tạo các cặp câu hỏi - trả lời (Q&A) cho chính sách chung, giờ hoạt động.
+    - **Tải lên tài liệu**: kéo thả file TXT, PDF, hoặc hình ảnh (bảng giá, danh mục sản phẩm).
+    - **Crawl từ link**: nạp nội dung trực tiếp từ URL website, video YouTube, hoặc bài Facebook.
+
+    <Warning>Sau khi nạp nguồn tri thức mới (đặc biệt crawl website), hệ thống cần **2-10 phút** để phân tích và lập chỉ mục. Bạn có thể tiếp tục các thao tác khác trong lúc chờ.</Warning>
+
+    <Tip>Video hướng dẫn: [Thêm tài liệu đầu tiên](https://www.youtube.com/watch?v=1-VYwNq_XPk)</Tip>
+  </Step>
+
+  <Step title="Chat thử nghiệm (Playground)">
+    Trong giao diện quản lý Bot, chọn tab **Chat thử**. Đây là sandbox để bạn kiểm tra cách bot phản hồi trước khi đưa ra phục vụ khách thật.
+
+    - Hỏi về bảng giá, phí vận chuyển, hoặc nhờ bot gợi ý sản phẩm.
+    - Nếu bot trả lời chưa chính xác, quay lại tab **Kiến thức** để bổ sung hoặc chỉnh sửa dữ liệu huấn luyện.
+    - Toàn bộ hội thoại trong Playground chỉ bạn nhìn thấy, không ảnh hưởng đến khách hàng thật.
+  </Step>
+</Steps>
+
+## Câu hỏi thường gặp khi bắt đầu
+
+<Accordion title="Cách tạo chatbot mới?">
+  Từ Sidebar chọn **Bot** > bấm nút tạo mới > điền thông tin ở tab **Thông tin cơ bản**. Chi tiết xem tại [Tạo và cấu hình bot](/product/bot-management/create-bot).
+</Accordion>
+
+<Accordion title="Tích hợp chatbot vào website như thế nào?">
+  Trong giao diện quản lý Bot, chọn tab **Tích hợp** > copy đoạn Script > dán vào thẻ `<head>` của website. Chi tiết xem tại [Tích hợp website](/product/integrations/website).
+</Accordion>
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Tổng quan" icon="chart-simple" href="/product/getting-started/dashboard">
+    Làm quen với các chỉ số và sidebar menu.
+  </Card>
+  <Card title="Giới thiệu EVOKA" icon="hand-wave" href="/product/introduction">
+    Xem tổng quan tính năng nền tảng.
+  </Card>
+</CardGroup>

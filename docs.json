@@ -1,122 +1,139 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
-  "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+  "name": "EVOKA",
+  "logo": {
+    "light": "/logo/light.png",
+    "dark": "/logo/dark.png"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#0D9373",
+    "light": "#07C983",
+    "dark": "#0D9373"
+  },
+  "metadata": {
+    "og:image": "/images/og-image.png",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:type": "website",
+    "og:site_name": "EVOKA Docs",
+    "og:description": "Tài liệu hướng dẫn EVOKA — nền tảng chatbot AI giúp doanh nghiệp tự động hoá tư vấn, bán hàng và chăm sóc khách hàng 24/7. Hướng dẫn tạo bot, huấn luyện tri thức, tích hợp website và theo dõi hiệu quả."
+  },
+  "topbarLinks": [
+    {
+      "name": "Hỗ trợ",
+      "url": "mailto:contact@evoka.vn"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Dùng miễn phí",
+    "url": "https://platform.evoka.vn/"
+  },
+  "tabs": [
+    {
+      "tab": "Hướng dẫn sử dụng",
+      "url": "product"
+    }
+  ],
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Hướng dẫn sử dụng",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Giới thiệu",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "product/introduction",
+              "product/getting-started/quickstart",
+              "product/getting-started/dashboard",
+              "product/getting-started/credits-and-quotas",
+              "product/getting-started/plans-and-pricing"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Quản lý Chatbot",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "product/bot-management/create-bot",
+              "product/bot-management/settings"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Quản lý Tri thức",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "product/knowledge-base/upload-files",
+              "product/knowledge-base/website-crawl"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Quản lý Bán hàng",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API reference",
-        "groups": [
-          {
-            "group": "API documentation",
-            "pages": [
-              "api-reference/introduction"
+              "product/commerce/shop-setup",
+              "product/commerce/products",
+              "product/commerce/orders",
+              "product/commerce/storefront"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Theo dõi & Kịch bản",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "product/monitoring/live-chat",
+              "product/monitoring/scripts",
+              "product/monitoring/analytics",
+              "product/monitoring/tags",
+              "product/monitoring/customers",
+              "product/monitoring/advanced-scripts"
+            ]
+          },
+          {
+            "group": "Tích hợp",
+            "pages": [
+              "product/integrations/integrations"
+            ]
+          },
+          {
+            "group": "Hỗ trợ",
+            "pages": [
+              "product/getting-started/troubleshooting",
+              "product/getting-started/glossary",
+              "getting-started/faq",
+              "getting-started/update-history"
+            ]
+          },
+          {
+            "group": "Chính sách",
+            "pages": [
+              "company/purchase-policy",
+              "company/payment-guide",
+              "company/terms-of-service",
+              "company/privacy-policy"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    ]
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+  "redirects": [
+    {"source": "/features/dashboard", "destination": "/product/getting-started/dashboard"},
+    {"source": "/features/create-chatbot", "destination": "/product/bot-management/create-bot"},
+    {"source": "/features/bot-overview", "destination": "/product/bot-management/settings"},
+    {"source": "/features/chatbot-knowledge", "destination": "/product/knowledge-base/upload-files"},
+    {"source": "/features/upload-documents", "destination": "/product/knowledge-base/upload-files"},
+    {"source": "/features/qa-manual", "destination": "/product/knowledge-base/upload-files"},
+    {"source": "/features/manage-files", "destination": "/product/knowledge-base/upload-files"},
+    {"source": "/features/crawl-url", "destination": "/product/knowledge-base/website-crawl"},
+    {"source": "/features/chatbot-script", "destination": "/product/monitoring/scripts"},
+    {"source": "/features/chat-chatbot", "destination": "/product/monitoring/live-chat"},
+    {"source": "/features/create-product", "destination": "/product/commerce/products"},
+    {"source": "/features/manage-products", "destination": "/product/commerce/products"},
+    {"source": "/features/update-product", "destination": "/product/commerce/products"},
+    {"source": "/features/bot-shop-overview", "destination": "/product/commerce/shop-setup"},
+    {"source": "/features/sales-overview", "destination": "/product/commerce/orders"},
+    {"source": "/integrations/website", "destination": "/product/integrations/integrations"},
+    {"source": "/tips/advanced-prompt", "destination": "/product/bot-management/settings"},
+    {"source": "/tips/behavior-tone", "destination": "/product/bot-management/settings"}
+  ],
+  "footerSocials": {
+    "website": "https://evoka.vn"
   }
 }

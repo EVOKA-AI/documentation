@@ -1,0 +1,118 @@
+---
+title: "Hệ thống Credit"
+description: "Hiểu cách EVOKA tính credit khi sử dụng AI — từ hội thoại, xử lý tài liệu đến tự động hóa bán hàng."
+icon: "coins"
+keywords: ["EVOKA credit", "tính credit AI", "chi phí chatbot", "credit hội thoại", "nâng cấp gói EVOKA"]
+---
+
+EVOKA sử dụng **hệ thống Credit** để tính chi phí khi bot hoạt động. Mỗi khi AI xử lý yêu cầu — trả lời khách hàng, tìm kiếm tri thức, xử lý tài liệu — hệ thống tự động trừ Credit tương ứng.
+
+---
+
+## Credit là gì?
+
+Credit là **đơn vị đo lường** mức sử dụng AI trên EVOKA. Khi bot trả lời một câu hỏi, hệ thống tính toán lượng tài nguyên AI đã dùng (số token xử lý) và quy đổi thành Credit.
+
+<Info>Credit được tính tự động — bạn không cần theo dõi token hay chi phí AI thủ công. Chỉ cần kiểm tra số dư Credit trên trang **Tổng quan**.</Info>
+
+---
+
+## 5 loại hoạt động tiêu hao Credit
+
+Mỗi lần bot hoạt động, Credit được phân loại theo **5 nhóm**:
+
+| Loại | Mô tả | Ví dụ hoạt động |
+|------|-------|----------------|
+| **Hội thoại AI** | Bot trả lời khách hàng qua chat | Trả lời câu hỏi, tóm tắt nội dung, viết phản hồi |
+| **Tìm kiếm & RAG** | Bot tìm kiếm trong tri thức để trả lời | Tra cứu tài liệu, tìm sản phẩm phù hợp |
+| **Xử lý tài liệu** | Phân tích và lập chỉ mục tài liệu mới | Upload PDF/DOCX, crawl website, huấn luyện bot |
+| **Tác vụ AI Agent** | Các tác vụ nâng cao của AI | Phân tích dữ liệu, gắn nhãn hội thoại, tra cứu đơn hàng |
+| **Tự động hóa Sales** | Bot tự động xử lý bán hàng | Tạo link thanh toán, tạo đơn hàng tự động |
+
+<Tip>Hội thoại đơn giản (câu hỏi ngắn, trả lời ngắn) tiêu hao ít Credit hơn so với hội thoại phức tạp (phân tích dài, nhiều bước xử lý).</Tip>
+
+---
+
+## Cách tính Credit
+
+Credit được tính dựa trên **số lượng token** AI xử lý trong mỗi yêu cầu:
+
+<Steps>
+  <Step title="AI xử lý yêu cầu">
+    Khi khách hàng gửi tin nhắn, bot sử dụng AI để đọc (input), suy luận (reasoning) và tạo câu trả lời (output).
+  </Step>
+  <Step title="Tính toán chi phí">
+    Hệ thống tính toán tổng token đã dùng, quy đổi theo bảng giá model AI tương ứng.
+  </Step>
+  <Step title="Trừ Credit">
+    Kết quả được làm tròn lên và trừ vào số dư Credit của bạn. Bạn nhận được **chi tiết theo từng loại** (hội thoại, tìm kiếm, xử lý tài liệu...).
+  </Step>
+</Steps>
+
+<Note>Credit luôn được **làm tròn lên** (ceiling) để đảm bảo tính chính xác. Ví dụ: 2.3 credit → 3 credit.</Note>
+
+---
+
+## Theo dõi Credit
+
+Bạn có thể xem số dư Credit tại trang **Tổng quan**:
+
+<CardGroup cols={2}>
+  <Card title="Số dư Credit" icon="coins">
+    Hiển thị tổng Credit còn lại trong tài khoản.
+  </Card>
+  <Card title="Dung lượng lưu trữ" icon="database">
+    Hiển thị dung lượng dữ liệu và media đã sử dụng (thanh tiến trình %).
+  </Card>
+</CardGroup>
+
+---
+
+## Cảnh báo tài nguyên
+
+Khi tài nguyên sắp hết, hệ thống tự động hiển thị **banner cảnh báo**:
+
+- **Cảnh báo vàng** (còn ≤ 20%): nhắc nhở nâng cấp gói
+- **Cảnh báo đỏ** (còn ≤ 5%): mức nghiêm trọng — dịch vụ có thể bị gián đoạn
+
+Banner kèm nút **Nâng cấp** để chuyển nhanh đến trang chọn gói.
+
+<Warning>Khi hết Credit hoặc dung lượng, bot sẽ **ngừng trả lời** cho đến khi bạn nâng cấp hoặc mua thêm.</Warning>
+
+---
+
+## Nâng cấp & Mua thêm
+
+<Steps>
+  <Step title="Vào trang Nâng cấp">
+    Nhấn **Nâng cấp** trên sidebar hoặc từ banner cảnh báo.
+  </Step>
+  <Step title="Chọn gói phù hợp">
+    So sánh các gói (Starter, Main, Add-on) với lượng Credit tương ứng.
+  </Step>
+  <Step title="Thanh toán qua Casso">
+    Quét mã QR bằng ứng dụng ngân hàng — hệ thống tự động xác nhận trong 5–10 phút.
+  </Step>
+</Steps>
+
+Xem chi tiết tại [Chính sách mua hàng](/company/purchase-policy) và [Hướng dẫn thanh toán](/company/payment-guide).
+
+→ So sánh tất cả gói và add-on tại [Gói & Bảng giá](/product/getting-started/plans-and-pricing).
+
+---
+
+## Câu hỏi thường gặp
+
+<AccordionGroup>
+  <Accordion title="Credit có hết hạn không?">
+    Không. Credit tồn tại trong tài khoản cho đến khi bạn sử dụng hết hoặc tài khoản bị chấm dứt.
+  </Accordion>
+
+  <Accordion title="Tại sao mỗi tin nhắn tiêu hao khác nhau?">
+    Credit phụ thuộc vào **độ phức tạp** của yêu cầu: câu hỏi dài hơn, câu trả lời chi tiết hơn, hoặc cần tìm kiếm nhiều tài liệu sẽ tiêu hao nhiều Credit hơn.
+  </Accordion>
+
+  <Accordion title="Tôi có thể xem chi tiết từng giao dịch Credit không?">
+    Hiện tại bạn có thể xem tổng Credit trên trang Tổng quan. Tính năng xem chi tiết từng giao dịch đang được phát triển.
+  </Accordion>
+</AccordionGroup>

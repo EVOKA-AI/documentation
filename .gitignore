@@ -1,0 +1,15 @@
+# === Agent / AI tooling ===
+.agent/
+.agents/
+skills-lock.json
+
+# === Internal specs & plans ===
+specs/
+
+# === Mintlify build ===
+.mintlify/
+node_modules/
+
+# === OS files ===
+.DS_Store
+Thumbs.db

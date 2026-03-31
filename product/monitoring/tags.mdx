@@ -1,0 +1,197 @@
+---
+title: "Quản lý Tag"
+sidebarTitle: "Tag"
+description: "Hướng dẫn tạo và quản lý tag phân loại hội thoại khách hàng trên EVOKA. Hỗ trợ gắn thẻ thủ công, tự động bằng AI (Agent Tagging) hoặc theo từ khóa (System Tagging) giúp doanh nghiệp theo dõi, lọc và phân tích hội thoại hiệu quả."
+keywords: ["EVOKA tag", "quản lý tag chatbot", "phân loại hội thoại", "gắn thẻ tự động AI", "agent tagging", "system tagging", "chatbot tag EVOKA", "auto tagging chatbot", "tag hội thoại"]
+icon: "tags"
+---
+
+## Tag là gì?
+
+Tag là **nhãn phân loại** giúp bạn tổ chức, lọc và phân tích hội thoại giữa khách hàng với chatbot. Mỗi tag có **tên**, **màu sắc** riêng và có thể được gắn vào hội thoại theo ba cách: **thủ công**, **tự động bằng AI**, hoặc **tự động theo từ khóa**.
+
+**Ví dụ tag phổ biến:**
+
+| Tag | Mục đích |
+|-----|----------|
+| 🔴 Khiếu nại | Hội thoại có phản hồi tiêu cực |
+| 🟢 Quan tâm mua | Khách hỏi về giá, thanh toán |
+| 🔵 Hỏi kỹ thuật | Câu hỏi về tính năng, cấu hình |
+| 🟡 Khách VIP | Khách hàng quan trọng, mua số lượng lớn |
+
+<Frame caption="Trang Quản lý Tag hiển thị danh sách tag với tên, màu sắc, từ khóa, trạng thái Agent/System Tagging">
+  <img src="/images/monitoring/tag-list-overview.png" alt="Danh sách tag trên EVOKA hiển thị các tag Khách mới và Khách VIP với cột tên, mô tả, màu sắc, từ khóa, trạng thái Agent gắn thẻ, Hệ thống gắn thẻ" />
+</Frame>
+
+---
+
+## Tạo tag mới
+
+<Steps>
+  <Step title="Mở trang Quản lý Tag">
+    Từ menu sidebar, chọn **Quản lý Tag**. Trang hiển thị danh sách tất cả tag đã tạo.
+  </Step>
+  <Step title="Nhấn Tạo Tag mới">
+    Nhấn nút **+ Tạo Tag mới** ở góc trên phải. Hộp thoại tạo tag sẽ hiện ra.
+  </Step>
+  <Step title="Điền thông tin tag">
+    Điền các trường sau:
+
+    | Trường | Bắt buộc | Mô tả |
+    |--------|:--------:|-------|
+    | **Tên Tag** | ✅ | Tên hiển thị của tag (ví dụ: "Khách VIP") |
+    | **Màu sắc** | ✅ | Chọn mã màu hex — nhấn vào ô màu để mở bảng chọn |
+    | **Mô tả** | ⚠️ | Bắt buộc nếu bật **Agent Tagging** |
+    | **Từ khóa** | ⚠️ | Bắt buộc nếu bật **System Tagging** |
+
+  </Step>
+  <Step title="Chọn chế độ gắn thẻ tự động (tùy chọn)">
+    Bạn có thể bật **một trong hai** chế độ gắn thẻ tự động ở cuối form (xem chi tiết bên dưới), hoặc để trống nếu chỉ muốn gắn thủ công.
+  </Step>
+  <Step title="Lưu tag">
+    Nhấn **Lưu** để tạo tag. Tag mới sẽ xuất hiện ngay trong danh sách.
+  </Step>
+</Steps>
+
+<Frame caption="Form Tạo Tag mới với các trường Tên, Màu sắc, Mô tả, Từ khóa và toggle Agent/System Tagging">
+  <img src="/images/monitoring/tag-create-form.png" alt="Form tạo tag mới trên EVOKA với trường Tên Tag, Màu sắc (hex), Mô tả, Từ khóa và hai toggle Agent Tagging và System Tagging" />
+</Frame>
+
+<Tabs>
+  <Tab title="Chọn màu sắc">
+    Nhấn vào ô màu sắc để mở **bảng chọn màu** (Color Picker). Bạn có thể:
+    - Kéo chọn trên bảng màu
+    - Nhập mã RGB trực tiếp
+    - Nhập mã hex (ví dụ: `#dc8add`)
+
+    <Frame caption="Bảng chọn màu sắc cho tag">
+      <img src="/images/monitoring/tag-color-picker.png" alt="Bảng chọn màu sắc color picker khi tạo tag trên EVOKA" />
+    </Frame>
+  </Tab>
+  <Tab title="Thêm từ khóa">
+    Nhập từ khóa vào ô **Từ khóa** rồi nhấn **+ Thêm từ khóa**. Bạn có thể thêm nhiều từ khóa — hệ thống sẽ gắn tag khi hội thoại chứa **bất kỳ từ khóa nào**.
+
+    <Frame caption="Form tạo tag với từ khóa đã nhập">
+      <img src="/images/monitoring/tag-form-keywords.png" alt="Form tạo tag trên EVOKA hiển thị ô nhập từ khóa với nút Thêm từ khóa" />
+    </Frame>
+  </Tab>
+</Tabs>
+
+---
+
+## Hai chế độ gắn thẻ tự động
+
+EVOKA hỗ trợ **hai chế độ** gắn thẻ tự động cho hội thoại. Hai chế độ này **không thể bật cùng lúc** trên cùng một tag.
+
+### Agent Tagging — AI gắn thẻ
+
+AI sẽ đọc nội dung hội thoại và **tự động gắn tag** dựa trên mô tả (description) bạn cung cấp.
+
+| Đặc điểm | Chi tiết |
+|-----------|----------|
+| **Cách hoạt động** | AI phân tích ngữ cảnh hội thoại, so sánh với mô tả tag |
+| **Yêu cầu** | Phải có **Mô tả** tag (bắt buộc) |
+| **Giới hạn** | Có giới hạn, tiêu tốn [Credit AI](/product/getting-started/credits-and-quotas) |
+| **Độ chính xác** | Cao — hiểu ngữ cảnh, không cần từ khóa chính xác |
+
+<Tip>
+  Viết mô tả tag **rõ ràng và cụ thể** để AI phân loại chính xác hơn.
+  Ví dụ: *"Hội thoại mà khách hàng thể hiện ý định mua hàng, hỏi giá, hoặc yêu cầu báo giá."*
+</Tip>
+
+### System Tagging — Hệ thống gắn thẻ theo từ khóa
+
+Hệ thống sẽ **tự động gắn tag** khi hội thoại chứa một trong các từ khóa đã định nghĩa. Đây là phương pháp **rule-based**, nhanh và không tốn credit.
+
+| Đặc điểm | Chi tiết |
+|-----------|----------|
+| **Cách hoạt động** | So khớp từ khóa (rule-based) trong nội dung hội thoại |
+| **Yêu cầu** | Phải có **ít nhất 1 từ khóa** |
+| **Giới hạn** | Không giới hạn, **không tốn credit** |
+| **Độ chính xác** | Phụ thuộc vào chất lượng từ khóa |
+
+<Warning>
+  Không thể xóa hết từ khóa khi System Tagging đang bật. Nếu muốn xóa hết từ khóa, hãy tắt System Tagging trước.
+</Warning>
+
+### So sánh Agent Tagging vs System Tagging
+
+| | Agent Tagging | System Tagging |
+|---|:---:|:---:|
+| Cách hoạt động | AI phân tích ngữ cảnh | So khớp từ khóa |
+| Yêu cầu | Mô tả tag | Từ khóa |
+| Tốn credit | ✅ Có | ❌ Không |
+| Giới hạn | Có | Không |
+| Độ chính xác | Cao (hiểu ngữ cảnh) | Trung bình (exact match) |
+| Phù hợp cho | Phân loại phức tạp, đa dạng | Gắn thẻ đơn giản, volume lớn |
+
+<Note>
+  Bạn có thể tạo tag **không bật chế độ nào** và chỉ gắn thẻ thủ công trong mục Tin nhắn.
+</Note>
+
+---
+
+## Gắn tag thủ công trong hội thoại
+
+Ngoài gắn thẻ tự động, bạn có thể gắn hoặc gỡ tag trực tiếp trên từng hội thoại:
+
+1. Mở mục **Tin nhắn** (Live Chat)
+2. Chọn một hội thoại từ danh sách
+3. Trong panel **Khách hàng** bên phải, tìm khu vực **Nhãn**
+4. Chọn tag muốn gắn — hoặc nhấn ✕ trên tag để gỡ
+
+<Frame caption="Giao diện Tin nhắn hiển thị tag 'Khách VIP' đã được gắn cho hội thoại trong panel Khách hàng">
+  <img src="/images/monitoring/tag-chat-inbox.png" alt="Giao diện hội thoại EVOKA với tag Khách VIP được gắn tự động, hiển thị trong panel thông tin khách hàng bên phải" />
+</Frame>
+
+<Frame caption="Chi tiết panel Khách hàng với nhãn (tag) đã gắn và thông tin đơn hàng">
+  <img src="/images/monitoring/tag-customer-panel.png" alt="Panel chi tiết khách hàng EVOKA hiển thị nhãn Hành vi khách hàng và Khách VIP cùng phân loại khách hàng, sản phẩm quan tâm" />
+</Frame>
+
+Xem thêm: [Quản lý tin nhắn](/product/monitoring/live-chat)
+
+---
+
+## Lọc hội thoại theo tag
+
+Trong mục **Tin nhắn**, bạn có thể lọc hội thoại theo tag bằng bộ lọc **Tag: Tất cả** ở đầu danh sách. Chọn tag cụ thể để chỉ hiển thị các hội thoại đã gắn tag đó.
+
+---
+
+## Quản lý tag đã tạo
+
+### Sửa tag
+
+Nhấn **biểu tượng bút chì** ✏️ trên tag trong danh sách → cập nhật thông tin → **Lưu**.
+
+Khi sửa tag, các hội thoại đã gắn tag đó sẽ **tự động cập nhật** tên và màu sắc mới.
+
+### Xóa tag
+
+Nhấn **biểu tượng thùng rác** 🗑️ trên tag → xác nhận xóa.
+
+<Warning>
+  Xóa tag sẽ **gỡ tag khỏi tất cả hội thoại** đã gắn. Hành động này không thể hoàn tác.
+</Warning>
+
+---
+
+## Câu hỏi thường gặp
+
+<AccordionGroup>
+  <Accordion title="Có thể bật cả Agent Tagging và System Tagging cùng lúc không?">
+    Không. Hai chế độ này **loại trừ lẫn nhau** (mutually exclusive) — bật một chế độ sẽ tự động tắt chế độ kia. Điều này đảm bảo không có xung đột logic khi gắn thẻ tự động.
+  </Accordion>
+  <Accordion title="Agent Tagging tốn bao nhiêu credit?">
+    Agent Tagging sử dụng AI để phân tích hội thoại, do đó tiêu tốn credit tương tự như một lượt chat AI. Xem thêm [Dung lượng & Credit](/product/getting-started/credits-and-quotas).
+  </Accordion>
+  <Accordion title="Tag có áp dụng cho tất cả bot không?">
+    Tag được quản lý ở **cấp tài khoản** và có thể áp dụng cho hội thoại của tất cả bot trong tài khoản đó.
+  </Accordion>
+  <Accordion title="Một hội thoại có thể có nhiều tag không?">
+    Có. Bạn có thể gắn **nhiều tag khác nhau** cho cùng một hội thoại, cả thủ công lẫn tự động.
+  </Accordion>
+  <Accordion title="Khi nào nên dùng Agent Tagging thay vì System Tagging?">
+    Dùng **Agent Tagging** khi nội dung hội thoại đa dạng và khó định nghĩa bằng từ khóa cố định (ví dụ: phân loại cảm xúc, ý định mua hàng). Dùng **System Tagging** khi tag dựa trên từ khóa rõ ràng và volume hội thoại lớn (ví dụ: "chốt hết", "báo giá").
+  </Accordion>
+</AccordionGroup>

@@ -1,0 +1,156 @@
+---
+title: "Tạo chatbot mới"
+description: "Hướng dẫn tạo chatbot EVOKA từ đầu: đặt tên, chọn vai trò, cấu hình phong cách giao tiếp và hành vi tương tác."
+keywords: ["tạo chatbot", "tạo bot AI", "cấu hình chatbot", "EVOKA", "chatbot cho doanh nghiệp"]
+icon: "robot"
+---
+
+Chatbot EVOKA là trợ lý AI hoạt động 24/7, trả lời khách hàng dựa trên tri thức bạn cung cấp. Mỗi tài khoản có thể tạo nhiều bot phục vụ các mục đích khác nhau — tư vấn sản phẩm, hỗ trợ kỹ thuật, hay chốt đơn hàng.
+
+Để bắt đầu, vào **Sidebar → Bot** để mở trang quản lý bot.
+
+<Frame caption="Trang quản lý bot hiển thị danh sách chatbot và nút Tạo Bot Mới">
+  <img src="/images/bot-list.png" alt="Danh sách chatbot EVOKA với nút Tạo Bot Mới trên giao diện quản lý bot" />
+</Frame>
+
+Bấm **Tạo Bot Mới** để mở dialog cấu hình với 3 tab.
+
+---
+
+<Steps>
+  <Step title="Điền thông tin cơ bản">
+    Tab đầu tiên yêu cầu các thông tin nhận dạng của bot:
+
+    | Trường | Mô tả | Bắt buộc |
+    |--------|-------|:--------:|
+    | **Tên Bot** | Tên hiển thị khi chat. Khuyến nghị 3-30 ký tự, ngắn gọn, dễ nhớ | ✓ |
+    | **Loại bot** | Phiên bản AI (hiện tại: EVOKA AI 1.0) | |
+    | **Avatar** | Ảnh đại diện, hỗ trợ JPG/PNG (tối đa 1 ảnh) | |
+    | **Ngành hàng** | Danh mục phù hợp với lĩnh vực kinh doanh | ✓ |
+    | **Mô tả** | Ghi chú về chức năng bot. Khuyến nghị 50-500 ký tự | |
+
+    <Frame caption="Tab Thông tin cơ bản đã điền đầy đủ tên, loại bot, ngành hàng và mô tả">
+      <img src="/images/bot-info-filled.png" alt="Tab Thông tin cơ bản đã điền tên bot, loại bot EVOKA AI 1.0, ngành hàng và mô tả chức năng" />
+    </Frame>
+
+    <Warning>**Tên Bot** và **Ngành hàng** là 2 trường bắt buộc. Nút **Tạo Bot** chỉ bấm được khi cả 2 đã điền.</Warning>
+  </Step>
+
+  <Step title="Cấu hình phong cách giao tiếp">
+    Tab thứ hai định hình cách bot nói chuyện với khách hàng qua 5 trường cấu hình, theo thứ tự trên giao diện:
+
+    <Frame caption="Tab Phong cách giao tiếp với 5 trường: Danh tính, Định vị, Xưng hô, Ngôn ngữ và Giọng điệu">
+      <img src="/images/create-bot/style-tab-overview.png" alt="Tab Phong cách giao tiếp hiển thị 5 trường cấu hình: Danh tính, Định vị, Xưng hô, Ngôn ngữ và Giọng điệu" />
+    </Frame>
+
+    ### Danh tính / Vai trò (Identity)
+
+    Quyết định vai trò cốt lõi của bot trong cuộc hội thoại.
+
+    | Tùy chọn | Mô tả |
+    |----------|-------|
+    | Trợ lý công ty | Đại diện chính thức cho đội ngũ công ty |
+    | Chuyên gia tư vấn | Chuyên gia có kiến thức sâu rộng trong lĩnh vực |
+    | Hỗ trợ khách hàng | Nhân viên hỗ trợ khách hàng chuyên nghiệp |
+    | Trợ lý cá nhân | Trợ lý thông minh và hữu ích |
+    | Tùy chỉnh | Nhập danh tính tùy chỉnh — hiện thêm ô nhập text |
+
+    <Frame caption="Dropdown chọn vai trò bot với 5 tùy chọn danh tính">
+      <img src="/images/bot-role.png" alt="Dropdown chọn vai trò bot EVOKA với 5 tùy chọn: Trợ lý công ty, Chuyên gia tư vấn, Hỗ trợ khách hàng, Trợ lý cá nhân, Tùy chỉnh" />
+    </Frame>
+
+    ### Cách định vị với người dùng (Audience)
+
+    Xác định mối quan hệ giữa bot và khách hàng.
+
+    | Tùy chọn | Mô tả |
+    |----------|-------|
+    | Thân thiện ngang hàng | Giao tiếp ngang hàng, thân thiện. Ví dụ: bạn |
+    | Dịch vụ chuyên nghiệp | Phục vụ một cách chuyên nghiệp và lịch sự. Ví dụ: quý khách |
+    | Tùy chỉnh | Nhập mô tả chi tiết |
+
+    <Frame caption="Dropdown Cách định vị với 3 tùy chọn: Thân thiện ngang hàng, Dịch vụ chuyên nghiệp, Tùy chỉnh">
+      <img src="/images/create-bot/audience-dropdown.png" alt="Dropdown Cách định vị với người dùng hiển thị 3 tùy chọn kèm mô tả chi tiết" />
+    </Frame>
+
+    ### Cách xưng hô (Pronouns)
+
+    | Tùy chọn | Mô tả |
+    |----------|-------|
+    | Ngôi thứ nhất - Ngang hàng | Nói ở ngôi thứ nhất, ví dụ: tôi, mình |
+    | Ngôi thứ nhất - Bề dưới | Nói ở ngôi thứ nhất, ví dụ: em, chúng em |
+    | Trung tính | Sử dụng cách xưng hô trung tính |
+    | Tùy chỉnh | Nhập cách xưng hô tùy chỉnh |
+
+    <Frame caption="Dropdown Cách xưng hô với 4 tùy chọn kèm ví dụ cụ thể">
+      <img src="/images/create-bot/pronouns-dropdown.png" alt="Dropdown Cách xưng hô hiển thị 4 tùy chọn: Ngôi thứ nhất Ngang hàng, Bề dưới, Trung tính, Tùy chỉnh" />
+    </Frame>
+
+    ### Ngôn ngữ
+
+    Chọn ngôn ngữ chính bot sử dụng để phản hồi. Mặc định là **Tiếng Việt**, có thể đổi sang ngôn ngữ khác ngay khi tạo hoặc sau đó tại [Cài đặt chatbot → Thông tin chung](/product/bot-management/settings#thông-tin-chung).
+
+    Hệ thống hỗ trợ 10 ngôn ngữ: Tiếng Việt, English, Français, Español, 中文, 日本語, 한국어, Deutsch, Italiano, Русский.
+
+    ### Giọng điệu giao tiếp (Tone)
+
+    | Tùy chọn | Mô tả |
+    |----------|-------|
+    | Thân thiện - Chuyên nghiệp | Kết hợp sự thân thiện với tính chuyên nghiệp |
+    | Ấm áp - Hữu ích | Giọng điệu ấm áp, luôn sẵn sàng giúp đỡ |
+    | Trang trọng - Kính trọng | Giọng điệu trang trọng và thể hiện sự kính trọng |
+    | Tùy chỉnh | Nhập mô tả giọng điệu tùy chỉnh |
+
+    <Frame caption="Dropdown Giọng điệu giao tiếp với 4 phong cách nói khác nhau">
+      <img src="/images/create-bot/tone-dropdown.png" alt="Dropdown Giọng điệu giao tiếp hiển thị 4 tùy chọn: Thân thiện Chuyên nghiệp, Ấm áp Hữu ích, Trang trọng Kính trọng, Tùy chỉnh" />
+    </Frame>
+
+    <Tip>Khi chọn **Tùy chỉnh** ở bất kỳ trường nào (Danh tính, Định vị, Xưng hô, Giọng điệu), hệ thống hiện thêm ô nhập văn bản để bạn mô tả chi tiết theo ý muốn.</Tip>
+  </Step>
+
+  <Step title="Thiết lập hành vi và tương tác">
+    Tab cuối cùng cấu hình cách bot mở đầu cuộc trò chuyện:
+
+    | Trường | Mô tả |
+    |--------|-------|
+    | **Tin nhắn chào mừng** | Câu đầu tiên hiển thị khi khách mở chat. Ví dụ: "Chào bạn! Mình có thể giúp gì cho bạn hôm nay?" |
+    | **Tin nhắn nhanh** | Danh sách câu gợi ý giúp khách dễ bắt đầu trò chuyện. Bấm **+ Thêm** để thêm nhiều tin nhắn, bấm **✕** để xóa |
+
+    <Frame caption="Tab Hành vi và Tương tác với tin nhắn chào mừng và tin nhắn nhanh gợi ý">
+      <img src="/images/behavior-tab.png" alt="Tab Hành vi và Tương tác cho phép cấu hình tin nhắn chào mừng và các tin nhắn nhanh gợi ý cho người dùng" />
+    </Frame>
+
+    Đảm bảo **Trạng thái hoạt động** đang bật, sau đó bấm **Tạo Bot**.
+  </Step>
+</Steps>
+
+<Note>Bot vừa tạo chưa có tri thức nào. Để bot trả lời chính xác, bạn cần [nạp tài liệu huấn luyện](/product/knowledge-base/upload-files) hoặc [crawl website](/product/knowledge-base/website-crawl).</Note>
+
+---
+
+## Câu hỏi thường gặp
+
+<Accordion title="Bot EVOKA hỗ trợ bao nhiêu ngôn ngữ?">
+  Hiện tại hỗ trợ 10 ngôn ngữ: Tiếng Việt, English, Français, Español, 中文, 日本語, 한국어, Deutsch, Italiano, Русский. Bạn chọn ngôn ngữ chính ở tab Phong cách giao tiếp khi tạo bot, hoặc thay đổi sau trong [Cài đặt chatbot](/product/bot-management/settings).
+</Accordion>
+
+<Accordion title="Có thể thay đổi vai trò và phong cách sau khi tạo bot không?">
+  Có. Vào trang [Cài đặt chatbot](/product/bot-management/settings), chọn section **Cấu hình bot** để chỉnh sửa bất kỳ lúc nào.
+</Accordion>
+
+<Accordion title="Mỗi tài khoản tạo được bao nhiêu bot?">
+  Số lượng bot phụ thuộc vào gói dịch vụ bạn đang sử dụng. Xem chi tiết tại trang Pricing.
+</Accordion>
+
+---
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Cài đặt chatbot" icon="gear" href="/product/bot-management/settings">
+    Chỉnh sửa thông tin, tính cách và hành vi bot sau khi tạo.
+  </Card>
+  <Card title="Nạp tri thức" icon="book-open" href="/product/knowledge-base/upload-files">
+    Tải tài liệu hoặc tạo Q&A để bot học và trả lời chính xác.
+  </Card>
+</CardGroup>

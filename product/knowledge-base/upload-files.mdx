@@ -1,0 +1,271 @@
+---
+title: "Huấn luyện chatbot bằng tài liệu"
+description: "Hướng dẫn đầy đủ 6 phương thức nạp tri thức cho chatbot EVOKA: Q&A thủ công, tải file TXT, crawl URL, audio, video upload và video từ mạng xã hội."
+keywords: ["huấn luyện chatbot", "nạp tri thức AI", "upload tài liệu bot", "Q&A chatbot", "crawl URL", "audio bot", "video bot", "EVOKA"]
+icon: "file-arrow-up"
+---
+
+Tri thức là bộ não của chatbot — quyết định nội dung bot có thể trả lời. EVOKA hỗ trợ **6 phương thức** nạp tri thức, từ nhập tay đến tự động hóa bằng AI. Dữ liệu được xử lý qua pipeline: trích xuất text → vector hóa → lập chỉ mục, đảm bảo chatbot trả lời nhanh và chính xác.
+
+**Truy cập:** vào trang quản lý bot → chọn bot → tab **Kiến thức** trên sidebar.
+
+<Frame caption="Trang quản lý tri thức chatbot với danh sách tài liệu PDF và TXT, trạng thái đồng bộ và nút Thêm kiến thức">
+  <img src="/images/knowledge/knowledge-list-overview.png" alt="Trang quản lý tri thức chatbot EVOKA hiển thị bảng danh sách kiến thức với file PDF đang tiến hành và file TXT hoàn thành, cùng thanh tìm kiếm và nút Thêm kiến thức" />
+</Frame>
+
+---
+
+## 6 phương thức huấn luyện
+
+Bấm **+ Thêm kiến thức** để mở dialog chọn loại. Giao diện chia 2 cột: bên trái là **Gợi ý chọn phương thức phù hợp** (mô tả từng loại + video hướng dẫn YouTube), bên phải là 6 card chọn nhanh.
+
+| Loại | Mô tả | Phù hợp với |
+|------|--------|-------------|
+| 🔵 **Kiến thức thủ công** | Tạo cặp câu hỏi - trả lời (Q&A) kèm ảnh minh họa | Chính sách cố định, giờ hoạt động, thông tin liên hệ |
+| 🟢 **Huấn luyện dạng file** | Upload file TXT | Chính sách bán hàng, chính sách bảo hành |
+| 🟠 **URL** | Crawl nội dung trực tiếp từ link website | Trang web có sẵn, bài viết blog |
+| 🟣 **File âm thanh** | Nạp từ file audio (7 định dạng) | Podcast, ghi âm đào tạo |
+| 🔴 **File video** | Upload file video (5 định dạng) | Video hướng dẫn, webinar |
+| 🔴 **Video mạng xã hội** | Nạp từ URL YouTube, TikTok, Facebook | Video đã đăng trên mạng xã hội |
+
+<Frame caption="Dialog chọn loại huấn luyện với 6 phương thức nạp tri thức">
+  <img src="/images/knowledge/select-training-type-new.png" alt="Dialog chọn loại huấn luyện chatbot EVOKA với 6 tùy chọn: Q&A thủ công, file, URL, audio, video upload và video mạng xã hội" />
+</Frame>
+
+---
+
+## Chi tiết từng phương thức
+
+<Tabs>
+  <Tab title="Q&A thủ công">
+    Tạo các cặp câu hỏi - trả lời cho thông tin cụ thể mà bot cần nắm chắc. Giao diện chia **2 cột**: bên trái hiển thị danh sách Q&A đã tạo (click để chỉnh sửa), bên phải là form nhập mới.
+
+    ### Các trường nhập liệu
+
+    | Trường | Mô tả |
+    |--------|-------|
+    | **Câu hỏi** | Nhập câu hỏi theo cách khách hàng hay hỏi. Bấm **+ Thêm câu hỏi** để thêm nhiều biến thể cho cùng một câu trả lời |
+    | **Câu trả lời** | Nội dung chính xác bot sẽ tham khảo khi trả lời |
+    | **Chọn ảnh** | Đính kèm ảnh minh họa (JPG, PNG — tối đa **3 ảnh**) |
+
+    ### Quy trình tạo Q&A
+
+    1. Bấm **+ Thêm kiến thức** → chọn **Huấn luyện dạng câu hỏi - câu trả lời**
+    2. Nhập ít nhất 1 câu hỏi và câu trả lời tương ứng
+    3. *(Tùy chọn)* Đính kèm ảnh minh họa
+    4. Bấm **Thêm kiến thức**
+
+    <Frame caption="Giao diện tạo Q&A thủ công với danh sách bên trái và form nhập bên phải">
+      <img src="/images/knowledge/manual-qa-form.png" alt="Giao diện tạo cặp câu hỏi và trả lời thủ công cho chatbot EVOKA với 2 cột: danh sách Q&A và form nhập liệu" />
+    </Frame>
+
+    <Tip>
+      **Mẹo tối ưu Q&A:**
+      - Viết câu hỏi theo **nhiều cách diễn đạt** giúp bot nhận diện intent tốt hơn. Ví dụ: "Giờ mở cửa?", "Mấy giờ đóng cửa?", "Cửa hàng hoạt động khi nào?"
+      - Dùng Q&A cho thông tin **thay đổi thường xuyên** (giá, khuyến mãi) vì dễ cập nhật hơn file
+      - Quản lý Q&A đã tạo: click vào entry bên trái để chỉnh sửa, dùng menu ⋮ để xóa
+    </Tip>
+  </Tab>
+
+  <Tab title="Tải lên file">
+    Upload file định dạng **TXT** (.txt) để nạp tri thức cho bot. Giao diện hiển thị vùng **kéo thả** (dropzone) hoặc click để chọn file từ máy tính.
+
+    <Note>Hiện tại EVOKA hỗ trợ upload file `.txt`. Các định dạng PDF, DOCX và CSV đang được phát triển và sẽ sớm khả dụng.</Note>
+
+    ### Giới hạn
+
+    | Thông số | Giá trị |
+    |----------|---------|
+    | Định dạng | `.txt` |
+    | Số file mỗi lần | Tối đa **1 file** |
+    | Encoding khuyến nghị | **UTF-8** |
+    | File mẫu | [Tải file mẫu tại đây](https://drive.google.com/drive/folders/1l-A_pKwq6u-q8ga5PIjJr-jAjqtV60v0?usp=sharing) |
+
+    <Warning>File phải sử dụng encoding **UTF-8** để tránh lỗi ký tự tiếng Việt. Nếu file hiện tại dùng encoding khác (Windows-1252, ANSI...), hãy mở bằng Notepad → **Save As** → chọn Encoding: **UTF-8**.</Warning>
+
+    ### Quy trình upload
+
+    1. Bấm **+ Thêm kiến thức** → chọn **Huấn luyện dạng file**
+    2. Kéo thả hoặc click chọn file `.txt` từ máy tính
+    3. File hiển thị preview với tên, dung lượng và định dạng
+    4. Bấm **Thêm kiến thức** để nạp vào tri thức
+    5. Hệ thống xử lý: trích xuất text → vector hóa → lập chỉ mục
+    6. Trạng thái chuyển từ **Đang xử lý** → **Hoàn thành**
+
+    <Frame caption="Giao diện tải lên file với vùng kéo thả và link file mẫu">
+      <img src="/images/knowledge/upload-file-dialog.png" alt="Giao diện tải lên file TXT cho chatbot EVOKA với vùng kéo thả và link tải file mẫu" />
+    </Frame>
+
+    <Tip>
+      **Cách chuẩn bị file để bot học hiệu quả:**
+      - Dùng heading rõ ràng chia theo chủ đề (ví dụ: `# Chính sách bảo hành`, `## Điều kiện`)
+      - Bỏ header/footer rác lặp lại (số trang, tên công ty ở cuối mỗi trang)
+      - Đặt câu hỏi-đáp án dạng Q&A giúp AI lấy ngữ cảnh chính xác nhất
+      - Giữ nội dung **ngắn gọn, tập trung** — 1 file = 1 chủ đề giúp bot trả lời chính xác hơn
+    </Tip>
+  </Tab>
+
+  <Tab title="Crawl URL">
+    Tự động đọc nội dung từ link website và chuyển thành tri thức. Giao diện hiển thị 3 tính năng nổi bật: **Tự động crawl** — **Xử lý nhanh** (2–10 phút) — **AI tối ưu**.
+
+    ### Quy trình crawl (2 bước)
+
+    <Steps>
+      <Step title="Nhập URL và phân tích">
+        Dán link trang web vào ô **Website URL**. Bấm **Phân tích URL** để hệ thống quét toàn bộ trang con (sub-pages).
+
+        - Chỉ hỗ trợ `http://` và `https://`
+        - URL không hợp lệ sẽ hiển thị cảnh báo đỏ
+      </Step>
+      <Step title="Chọn trang con và bắt đầu crawl">
+        Sau khi phân tích, hệ thống hiển thị danh sách URL tìm được dạng **checkbox list**:
+        - Mặc định **tất cả URL đều được chọn**
+        - Bạn có thể bỏ chọn các trang không muốn nạp
+        - Dùng checkbox **Chọn tất cả** để bật/tắt nhanh
+
+        Bấm **Bắt đầu crawl** để nạp nội dung.
+      </Step>
+    </Steps>
+
+    <Frame caption="Giao diện Crawl URL với 3 badges tính năng và ô nhập URL">
+      <img src="/images/knowledge/crawl-url-dialog.png" alt="Giao diện crawl URL chatbot EVOKA với 3 tính năng: Tự động crawl, Xử lý nhanh, AI tối ưu và ô nhập URL website" />
+    </Frame>
+
+    <Info>
+      **Thông tin quan trọng:**
+      - Quá trình crawl diễn ra trong nền và mất 2–10 phút
+      - Bot có thể hoạt động bình thường trong lúc chờ
+      - Kiến thức sẽ tự động được thêm vào bot sau khi hoàn thành
+    </Info>
+  </Tab>
+
+  <Tab title="Audio">
+    Upload file âm thanh để AI tự động phiên âm thành text và nạp vào tri thức bot.
+
+    ### Định dạng hỗ trợ
+
+    | Định dạng | Extensions |
+    |-----------|-----------|
+    | **Âm thanh** | `.mp3`, `.wav`, `.ogg`, `.m4a`, `.opus`, `.flac`, `.aac` |
+    | Số file mỗi lần | Tối đa **1 file** |
+
+    ### Quy trình upload audio
+
+    1. Bấm **+ Thêm kiến thức** → chọn **File âm thanh**
+    2. Kéo thả hoặc click chọn file audio
+    3. Bấm **Thêm kiến thức**
+    4. Hệ thống xử lý: phiên âm audio → trích xuất text → vector hóa
+
+    <Frame caption="Giao diện upload file âm thanh với danh sách 7 định dạng hỗ trợ">
+      <img src="/images/knowledge/audio-upload-dialog.png" alt="Giao diện upload file âm thanh cho chatbot EVOKA hỗ trợ 7 định dạng: mp3, wav, ogg, m4a, opus, flac, aac" />
+    </Frame>
+  </Tab>
+
+  <Tab title="Video">
+    EVOKA hỗ trợ **2 cách** nạp tri thức từ video: upload file trực tiếp hoặc dán link từ mạng xã hội. Chuyển đổi giữa 2 tab **Tải lên** và **Từ mạng xã hội** ngay trên giao diện.
+
+    ### Cách 1: Upload file video
+
+    | Thông số | Giá trị |
+    |----------|---------|
+    | Định dạng | `.mp4`, `.mov`, `.avi`, `.mkv`, `.webm` |
+    | Số file mỗi lần | Tối đa **1 file** |
+
+    1. Chọn tab **Tải lên**
+    2. Kéo thả hoặc click chọn file video
+    3. Bấm **Thêm kiến thức**
+
+    <Frame caption="Tab Tải lên — upload file video với 5 định dạng hỗ trợ">
+      <img src="/images/knowledge/video-upload-tab.png" alt="Tab tải lên file video cho chatbot EVOKA hỗ trợ 5 định dạng: mp4, mov, avi, mkv, webm" />
+    </Frame>
+
+    ### Cách 2: Từ mạng xã hội (YouTube, TikTok, Facebook)
+
+    1. Chọn tab **Từ mạng xã hội**
+    2. Dán URL video vào ô nhập (ví dụ: `https://youtube.com/watch?v=...`)
+    3. Bấm **Kiểm tra** — hệ thống hiển thị preview: tiêu đề, kích thước, trạng thái
+    4. Nếu video hợp lệ và kích thước phù hợp → bấm **Thêm kiến thức**
+
+    <Frame caption="Tab Từ mạng xã hội — nhập URL video YouTube, TikTok hoặc Facebook">
+      <img src="/images/knowledge/video-url-tab.png" alt="Tab từ mạng xã hội cho chatbot EVOKA nhập URL video từ YouTube, TikTok, Facebook với nút Kiểm tra" />
+    </Frame>
+
+    <Warning>
+      Bạn **bắt buộc** phải bấm **Kiểm tra** trước khi thêm kiến thức từ URL mạng xã hội. Hệ thống cần xác minh kích thước video trước khi xử lý.
+    </Warning>
+  </Tab>
+</Tabs>
+
+---
+
+## Quản lý tri thức
+
+Danh sách tất cả nguồn tri thức đã nạp hiển thị dạng bảng tại tab **Kiến thức**:
+
+| Cột | Mô tả |
+|-----|-------|
+| ☐ | Checkbox chọn để thao tác hàng loạt |
+| **STT** | Số thứ tự (phân trang) |
+| **Loại** | Badge màu hiển thị phương thức nạp: Tài liệu, Q&A, URL, Audio, Video, YouTube/TikTok/Facebook |
+| **Nguồn/Câu hỏi** | Tên file, hostname URL, hoặc nội dung câu hỏi Q&A |
+| **Trạng thái đồng bộ** | Tiến trình xử lý tri thức |
+| **Thao tác** | Xem chi tiết, chỉnh sửa, xóa |
+
+### Trạng thái đồng bộ
+
+| Trạng thái | Ý nghĩa |
+|------------|---------|
+| **Chờ xử lý** | Đang chờ trong hàng đợi |
+| **Đang xử lý** | Hệ thống đang trích xuất, vector hóa và lập chỉ mục |
+| **Hoàn thành** | Tri thức sẵn sàng — bot có thể sử dụng |
+| **Thất bại** | Xảy ra lỗi trong quá trình xử lý |
+
+<Tip>
+  Dùng **bộ lọc Loại** (icon 🔽 cạnh cột Loại) để lọc nhanh theo phương thức nạp. Bạn cũng có thể **tìm kiếm** theo tên file hoặc nội dung câu hỏi qua thanh tìm kiếm phía trên bảng.
+</Tip>
+
+<Warning>
+  **Cập nhật tài liệu**: khi nội dung thay đổi, **xóa bản cũ** trước rồi upload bản mới. Hệ thống không tự gộp nội dung trùng lặp — nếu để chung file cũ và mới, bot sẽ bị nhầm lẫn.
+</Warning>
+
+---
+
+## Câu hỏi thường gặp
+
+<AccordionGroup>
+  <Accordion title="Hệ thống hỗ trợ upload những định dạng file nào?">
+    - **Tài liệu**: `.txt`
+    - **Âm thanh**: `.mp3`, `.wav`, `.ogg`, `.m4a`, `.opus`, `.flac`, `.aac`
+    - **Video**: `.mp4`, `.mov`, `.avi`, `.mkv`, `.webm`
+    - **Video URL**: YouTube, TikTok, Facebook
+  </Accordion>
+
+  <Accordion title="Thời gian xử lý mất bao lâu?">
+    Từ vài giây đến vài phút tùy dung lượng. Với crawl URL, thời gian từ 2–10 phút tùy số lượng trang. Bot vẫn hoạt động bình thường trong lúc chờ xử lý.
+  </Accordion>
+
+  <Accordion title="Có thể upload nhiều file cùng lúc không?">
+    Hiện tại mỗi lần chỉ upload được **1 file** cho mỗi phương thức (file, audio, video). Với Q&A thủ công, bạn có thể tạo nhiều entry liên tiếp.
+  </Accordion>
+
+  <Accordion title="Làm sao cập nhật nội dung tri thức đã nạp?">
+    Xóa bản cũ trong bảng quản lý tri thức, sau đó upload lại bản mới. Đối với Q&A thủ công, bạn có thể chỉnh sửa trực tiếp bằng cách click vào entry.
+  </Accordion>
+
+  <Accordion title="Video từ mạng xã hội có giới hạn kích thước không?">
+    Có. Sau khi dán URL và bấm **Kiểm tra**, hệ thống sẽ hiển thị kích thước video và trạng thái: ✅ hợp lệ hoặc ⚠️ quá lớn. Video quá lớn không thể nạp vào tri thức.
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Crawl website" icon="globe" href="/product/knowledge-base/website-crawl">
+    Hướng dẫn chi tiết quy trình crawl URL 2 bước.
+  </Card>
+  <Card title="Cài đặt chatbot" icon="gear" href="/product/bot-management/settings">
+    Chỉnh sửa tính cách, giọng điệu và hành vi bot.
+  </Card>
+</CardGroup>

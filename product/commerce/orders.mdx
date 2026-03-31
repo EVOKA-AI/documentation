@@ -1,0 +1,161 @@
+---
+title: "Quản lý đơn hàng"
+description: "Tổng quan về đơn hàng EVOKA: quy trình đặt hàng tự động qua chatbot AI, trang thanh toán, trạng thái đơn hàng và quản lý giao dịch."
+keywords: ["đơn hàng chatbot", "quản lý đơn hàng AI", "thanh toán tự động", "EVOKA", "bán hàng tự động", "đặt hàng qua chat"]
+icon: "clipboard-list"
+---
+
+Đơn hàng trong EVOKA được **tạo tự động** khi khách hàng đặt mua sản phẩm thông qua chatbot AI. Bot đóng vai trò nhân viên tư vấn — giới thiệu sản phẩm, giải đáp thắc mắc và hỗ trợ khách hoàn tất đơn hàng ngay trong cuộc trò chuyện.
+
+---
+
+## Quy trình đặt hàng tự động
+
+Các bước từ khi khách hàng bắt đầu chat đến khi đơn hàng được tạo:
+
+<Steps>
+  <Step title="Khách hàng bắt đầu chat">
+    Khách truy cập website/fanpage → chat với bot AI. Bot chào hỏi và hỏi nhu cầu.
+  </Step>
+
+  <Step title="Bot tư vấn sản phẩm">
+    Dựa trên nhu cầu khách, bot tìm kiếm trong danh mục sản phẩm và:
+    - Giới thiệu sản phẩm phù hợp (tên, giá, mô tả, ảnh)
+    - Trả lời câu hỏi về chính sách bán hàng, bảo hành
+    - Gợi ý các sản phẩm liên quan
+  </Step>
+
+  <Step title="Khách xác nhận mua">
+    Khi khách quyết định mua, bot thu thập thông tin:
+    - Tên, số điện thoại khách hàng
+    - Sản phẩm và số lượng đặt mua
+    - Biến thể (màu sắc, kích thước...) nếu có
+  </Step>
+
+  <Step title="Bot gửi link thanh toán">
+    Hệ thống tự động tạo đơn hàng và gửi **link thanh toán** cho khách ngay trong cửa sổ chat. Khách chỉ cần bấm **"Xem ngay"** để chuyển sang trang thanh toán và hoàn tất đơn hàng.
+  </Step>
+</Steps>
+
+<Frame caption="Quy trình chat chốt đơn — Bot tự động gửi link thanh toán cho khách sau khi xác nhận mua, kèm thông tin chi tiết bên panel phải">
+  <img src="/images/orders/order-chat-flow.png" alt="Giao diện chat EVOKA: Bot Thời Trang tự động chốt đơn Áo baby size L màu Đỏ, gửi link thanh toán cho khách Nguyễn Đức Hoàng — panel phải hiển thị nhãn Khách vip, phân loại Người quyết định mua, SP quan tâm, thông tin bổ sung" />
+</Frame>
+
+### Panel thông tin khách hàng
+
+Tại mỗi cuộc trò chuyện, panel bên phải hiển thị **thông tin chi tiết** của khách hàng:
+
+| Mục | Mô tả |
+|-----|-------|
+| **Thông tin cơ bản** | Tên, email, SĐT, trạng thái (Đã chốt đơn) |
+| **Nhãn** | Hành vi khách hàng, tag tùy chỉnh (VD: Khách vip) |
+| **Phân loại** | Giai đoạn mua hàng: Đang tìm hiểu / Người quyết định mua |
+| **Sản phẩm quan tâm** | Sản phẩm khách đã hỏi hoặc mua |
+| **Thông tin bổ sung** | Số lượng, địa chỉ giao, màu sắc, size... |
+| **Ghi chú** | Ghi chú nội bộ của nhân viên |
+
+<Frame caption="Panel khách hàng chi tiết — nhãn, phân loại, sản phẩm quan tâm và thông tin bổ sung">
+  <img src="/images/orders/order-customer-panel.png" alt="Panel khách hàng EVOKA: Nguyễn Đức Hoàng — SĐT 0941720502, trạng thái Đã chốt đơn, nhãn Khách vip, phân loại Người quyết định mua, SP quan tâm: áo baby, thông tin bổ sung: 1 cái, Gò Vấp TP HCM, Màu Đỏ, Size L" />
+</Frame>
+
+---
+
+## Trang thanh toán
+
+Khi khách bấm link thanh toán, **trang thanh toán** hiển thị:
+
+- **Giỏ hàng**: Sản phẩm đã chọn với ảnh, giá gốc/khuyến mãi, số lượng, biến thể (kích thước, màu sắc)
+- **Tóm tắt đơn hàng**: Tổng cộng (đã bao gồm VAT), nút **"Thanh toán ngay"**
+- **Thông tin giao hàng**: Số điện thoại, người nhận, địa chỉ nhận hàng
+- Nút **"Xác nhận thông tin đơn hàng"** để hoàn tất
+
+<Frame caption="Trang checkout — giỏ hàng với sản phẩm, biến thể, giá và nút Thanh toán ngay">
+  <img src="/images/orders/order-checkout-top.png" alt="Trang checkout EVOKA: Áo baby 240.000đ (KM từ 300.000đ), kích thước L, màu Đỏ, số lượng 1 — Tóm tắt đơn hàng bên phải với nút Thanh toán ngay, Bảo vệ người dùng và Hỗ trợ 24/7" />
+</Frame>
+
+<Frame caption="Phần thông tin giao hàng — SĐT, người nhận, địa chỉ và xác nhận đơn hàng">
+  <img src="/images/orders/order-checkout-bottom.png" alt="Form thông tin giao hàng EVOKA: nhập số điện thoại, người nhận, địa chỉ nhận hàng — nút Xác nhận thông tin đơn hàng, footer hiển thị Điều khoản dịch vụ và Chính sách bảo mật" />
+</Frame>
+
+---
+
+## Quản lý đơn hàng
+
+Hệ thống cung cấp trang **Quản lý Đơn hàng** với bảng danh sách tất cả đơn hàng:
+
+| Cột | Mô tả |
+|-----|-------|
+| **Khách hàng** | Tên + SĐT (nếu có) |
+| **Trạng thái đơn hàng** | Badge: Mới / Đang xử lý / Hoàn thành / Đã hủy |
+| **Tổng tiền** | Giá trị đơn hàng (VNĐ), có thể sắp xếp |
+| **Ngày tạo** | Ngày giờ tạo đơn, có thể sắp xếp |
+| **Chat** | Link **"Xem Đoạn chat"** — mở lại cuộc trò chuyện gốc |
+
+<Note>
+  Tìm kiếm đơn hàng bằng **mã đơn hàng** qua thanh tìm kiếm phía trên bảng.
+</Note>
+
+<Frame caption="Bảng danh sách đơn hàng — khách hàng, trạng thái, tổng tiền, ngày tạo và link xem đoạn chat">
+  <img src="/images/orders/order-list.png" alt="Trang quản lý đơn hàng EVOKA: đơn hàng Khách lê 240.000đ trạng thái Đang xử lý, ngày tạo 05/03/2026, link Xem Đoạn chat — thanh tìm kiếm theo mã đơn hàng" />
+</Frame>
+
+### Chi tiết đơn hàng
+
+Bấm vào một đơn hàng trong bảng để mở chi tiết bên dưới:
+
+- **Mã đơn hàng**: Mã số duy nhất để tra cứu
+- **Bảng sản phẩm**: Tên SP, phân loại, số lượng, đơn giá, thành tiền
+- **Ghi chú**: Ghi chú từ khách hàng (nếu có)
+- **Tổng cộng**: Tổng giá trị đơn hàng
+
+<Frame caption="Chi tiết đơn hàng mở rộng — Áo baby 240.000đ × 1, tổng cộng 240.000đ">
+  <img src="/images/orders/order-detail.png" alt="Chi tiết đơn hàng EVOKA: mã đơn hàng, sản phẩm Áo baby chưa chọn phân loại, số lượng 1, đơn giá 240.000đ, thành tiền 240.000đ — Ghi chú: Không có ghi chú, Tổng cộng 240.000đ" />
+</Frame>
+
+---
+
+## Trạng thái đơn hàng
+
+Mỗi đơn hàng có trạng thái theo dõi tiến trình xử lý:
+
+| Trạng thái | Ý nghĩa |
+|------------|---------|
+| **Mới** | Đơn hàng vừa được tạo, chờ xác nhận |
+| **Đang xử lý** | Đang chuẩn bị và đóng gói |
+| **Hoàn thành** | Đã giao hàng và thanh toán thành công |
+| **Đã hủy** | Đơn hàng bị hủy (bởi khách hoặc shop) |
+
+---
+
+## Câu hỏi thường gặp
+
+<AccordionGroup>
+  <Accordion title="Đơn hàng được tạo khi nào?">
+    Đơn hàng được tạo tự động khi khách hàng xác nhận mua trong cuộc trò chuyện với chatbot. Hệ thống sẽ lập đơn và gửi link thanh toán cho khách ngay lập tức.
+  </Accordion>
+
+  <Accordion title="Có thể tạo đơn hàng thủ công không?">
+    Có. Ngoài quy trình tự động qua chatbot, bạn có thể tạo đơn hàng thủ công thông qua trang quản lý.
+  </Accordion>
+
+  <Accordion title="Làm sao biết khách đang chat muốn mua gì?">
+    Chatbot AI tự động nhận diện ý định mua hàng từ cuộc trò chuyện. Khi phát hiện khách quan tâm đến sản phẩm, bot chủ động giới thiệu và hướng dẫn đặt hàng.
+  </Accordion>
+
+  <Accordion title="Xem lại đoạn chat liên quan đơn hàng ở đâu?">
+    Bấm link **"Xem Đoạn chat"** ở cột cuối cùng trong bảng đơn hàng. Hệ thống sẽ mở lại cuộc trò chuyện gốc giữa bot và khách hàng.
+  </Accordion>
+</AccordionGroup>
+
+---
+
+## Tiếp theo
+
+<CardGroup cols={2}>
+  <Card title="Quản lý sản phẩm" icon="box" href="/product/commerce/products">
+    Tạo và chỉnh sửa danh mục sản phẩm cho chatbot bán hàng.
+  </Card>
+  <Card title="Thiết lập Shop" icon="store" href="/product/commerce/shop-setup">
+    Hoàn thành 6 điều kiện kích hoạt trang bán hàng.
+  </Card>
+</CardGroup>
